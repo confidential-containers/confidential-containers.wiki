@@ -60,6 +60,10 @@ Enclave Attestation Architecture.
 
 Extensible Firmware Interface.
 
+### EHD
+
+Enclave Held Data.
+
 ## F
 
 ## FW
