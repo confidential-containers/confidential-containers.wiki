@@ -196,6 +196,10 @@ Platform Security Processor.
 
 ## R
 
+### RATS
+
+[Remote Attestation Procedures](https://datatracker.ietf.org/doc/html/draft-ietf-rats-architecture-12.txt).
+
 ## S
 
 ### SEV
