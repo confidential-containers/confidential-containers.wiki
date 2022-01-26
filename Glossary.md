@@ -36,6 +36,10 @@ A user space authentication service.
 
 Cloud Native Security.
 
+### CSP
+
+Cloud Service Provider or Cryptographic Service Provider.
+
 ## D
 
 ## E
@@ -52,13 +56,21 @@ Enclave Attestation Architecture.
 
 ### HE
 
-Homomorphic Encryption
+Homomorphic Encryption.
+
+# HKD
+
+Host Key Document. IBM specific host certificate.
 
 ## I
 
 ### IAAS
 
 Infrastructure as a Service
+
+### ISV
+
+Independent Software Vendor.
 
 ## J
 
@@ -99,6 +111,10 @@ Linux Unified Key Setup. Linux disk encryption specification used by
 
 ## O
 
+### OEM
+
+Original Equipment Manufacturer.
+
 ### OPA
 
 [Open Policy Agent](https://www.openpolicyagent.org). Policy-based
@@ -110,11 +126,35 @@ control for cloud native environments.
 
 Public Key Cryptography Standard.
 
+### PLBCO
+
+Private Layer Block Cipher Options.
+
 ## Q
 
 ## R
 
 ## S
+
+### SEV
+
+[AMD's Secure Encrypted Virtualization](https://developer.amd.com/sev).
+Uses one key per virtual machine to isolate guests and the hypervisor
+from one another.
+
+### SEV-ES
+
+[AMD's Secure Encrypted Virtualization-Encrypted State](https://developer.amd.com/sev).
+Encrypts all CPU register contents when a VM stops running.
+
+### SHA
+
+Secure Hashing Algorithm. A family of cryptographic hash functions.
+
+### SME
+
+[AMD's Secure Memory Encryption](https://developer.amd.com/sev).
+Uses a single key to encrypt system memory.
 
 ## T
 
@@ -136,7 +176,14 @@ Trusted Execution Environment.
 
 ### TPM
 
-Trusted Platform Module.
+Trusted Platform Module. A dedicated micro controller used to store
+secrets such as cryptographic keys. A secure cryptographic processor.
+
+### TXT
+
+Intel's Trusted Execution Technology. A set of hardware extensions to
+Intel processors and chipsets that allow the authenticity of a
+system to be attested.
 
 ## U
 
