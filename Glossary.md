@@ -105,7 +105,7 @@ Galois/Counter Mode.
 ### GOP
 
 - Graphics Output Protocol.
-- Guest Owner Proxy.
+- Guest Owner Proxy. Another term for [KBS](#KBS)
 
 ### GUID
 
