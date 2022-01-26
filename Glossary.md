@@ -19,13 +19,30 @@
 
 ## A
 
+### AA
+
+[Attestation agent](https://github.com/confidential-containers/attestation-agent).
+A user space authentication service.
+
 ## B
 
 ## C
 
+### CC
+
+[Confidential Containers](https://github.com/confidential-containers).
+
+### CNS
+
+Cloud Native Security.
+
 ## D
 
 ## E
+
+### EAA
+
+Enclave Attestation Architecture.
 
 ## F
 
@@ -33,7 +50,15 @@
 
 ## H
 
+### HE
+
+Homomorphic Encryption
+
 ## I
+
+### IAAS
+
+Infrastructure as a Service
 
 ## J
 
@@ -45,7 +70,28 @@
 - [Kata Containers code on GitHub](https://github.com/kata-containers)
 - [Kata Containers glossary](https://github.com/kata-containers/kata-containers/wiki/Glossary)
 
+### KBC
+
+Key Broker Client (a KBS client).
+
+### KBS 
+
+Key Broker Service.
+
+### KEK
+
+Key Encryption Key.
+
 ## L
+
+### LEK
+
+Layer Encryption Key.
+
+### LUKS
+
+Linux Unified Key Setup. Linux disk encryption specification used by
+`dm-crypt` and `cryptsetup`.
 
 ## M
 
@@ -53,7 +99,16 @@
 
 ## O
 
+### OPA
+
+[Open Policy Agent](https://www.openpolicyagent.org). Policy-based
+control for cloud native environments.
+
 ## P
+
+### PKCS
+
+Public Key Cryptography Standard.
 
 ## Q
 
@@ -62,6 +117,26 @@
 ## S
 
 ## T
+
+### TB 
+
+Trusted Boot.
+
+### TCB
+
+Trusted Computing Base.
+
+### TD
+
+Trust Domain.
+
+### TEE
+
+Trusted Execution Environment.
+
+### TPM
+
+Trusted Platform Module.
 
 ## U
 
