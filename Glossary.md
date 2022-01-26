@@ -117,7 +117,7 @@ Hardware-based [TEE](#tee).
 
 ### IAAS
 
-Infrastructure as a Service
+Infrastructure as a Service.
 
 ### Intel SECL-DC
 
