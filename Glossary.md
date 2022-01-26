@@ -209,6 +209,10 @@ control for cloud native environments.
 
 ## P
 
+### PCR
+
+Platform Configuration Register.
+
 ### PDH
 
 Platform `Diffie-Hellman` Key.
