@@ -178,6 +178,11 @@ Original Equipment Manufacturer.
 [Open Policy Agent](https://www.openpolicyagent.org). Policy-based
 control for cloud native environments.
 
+### OVMF
+
+[Open VM Firmware](https://wiki.ubuntu.com/UEFI/OVMF). UEFU firmware
+used by hypervisors.
+
 ## P
 
 ### PKCS
