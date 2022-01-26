@@ -46,6 +46,10 @@ Certificate Authority.
 
 [Confidential Containers](https://github.com/confidential-containers).
 
+### CCC
+
+[Confidential Computing Consortium](https://confidentialcomputing.io).
+
 ### CFV
 
 Configuration Firmware Volume.
