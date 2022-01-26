@@ -180,8 +180,8 @@ control for cloud native environments.
 
 ### OVMF
 
-[Open VM Firmware](https://wiki.ubuntu.com/UEFI/OVMF). UEFU firmware
-used by hypervisors.
+[Open VM Firmware](https://wiki.ubuntu.com/UEFI/OVMF).
+[UEFI](#uefi) firmware used by hypervisors.
 
 ## P
 
