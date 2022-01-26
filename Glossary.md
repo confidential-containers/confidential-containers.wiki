@@ -22,7 +22,7 @@
 ### AA
 
 [Attestation agent](https://github.com/confidential-containers/attestation-agent).
-A user space authentication service.
+A user space authentication service. The Attestation Agent provides secrets to guest user space after facilitating the measurement of the guest. Usually these secrets are container decryption keys used by [ocicrypt-rs](https://github.com/containers/ocicrypt-rs) to decrypt confidential workloads. The Attestation Agent has a modular interface that supports many different [Key Broker Clients](#KBC) (KBCs). KBCs carry out secret provisioning in conjunction with a trusted [Key Broker Server](KBS) (KBS).
 
 ### AE
 
