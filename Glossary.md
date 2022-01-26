@@ -190,8 +190,10 @@ Secure Hashing Algorithm. A family of cryptographic hash functions.
 
 ### SME
 
-[AMD's Secure Memory Encryption](https://developer.amd.com/sev).
-Uses a single key to encrypt system memory.
+- [AMD's Secure Memory Encryption](https://developer.amd.com/sev).
+  Uses a single key to encrypt system memory.
+- Subject Matter Expert.
+- Small / Medium sized Enterprise.
 
 ## T
 
