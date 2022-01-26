@@ -88,6 +88,14 @@ Hardware Security Module.
 
 Infrastructure as a Service
 
+### Intel SECL-DC
+
+[Intel Security Libraries for Data Center](https://github.com/intel-secl).
+
+### ISECL
+
+See [Intel SECL-DC](#intel-secl-dc).
+
 ### ISV
 
 Independent Software Vendor.
