@@ -24,6 +24,16 @@
 [Attestation agent](https://github.com/confidential-containers/attestation-agent).
 A user space authentication service.
 
+### AE
+
+Authenticated Encryption.
+
+### AEAD
+
+[Authenticated Encryption](#ae)
+with Associated Data assures the confidentiality and authenticity of the data.
+
+Authenticated Encryption.
 ## B
 
 ## C
@@ -71,6 +81,10 @@ Enclave Held Data.
 Firmware.
 
 ## G
+
+### GCM
+
+Galois/Counter Mode.
 
 ### GOP
 
@@ -195,6 +209,10 @@ control for cloud native environments.
 
 ## P
 
+### PDH
+
+Platform `Diffie-Hellman` Key.
+
 ### PKCS
 
 A family of Public Key Cryptography Standards, and example being
@@ -274,6 +292,10 @@ Transparent Data Encryption for databases.
 ### TEE
 
 Trusted Execution Environment such as a [TPM](#tpm) or [SGX](#sgx).
+
+### TLS
+
+Transport Layer Security.
 
 ### TPM
 
