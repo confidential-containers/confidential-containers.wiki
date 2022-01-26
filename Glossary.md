@@ -74,7 +74,8 @@ Firmware.
 
 ### GOP
 
-Graphics Output Protocol.
+- Graphics Output Protocol.
+- Guest Owner Proxy.
 
 ### GUID
 
