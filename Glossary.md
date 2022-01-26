@@ -165,6 +165,15 @@ Linux Unified Key Setup. Linux disk encryption specification used by
 
 ## M
 
+### MIM
+
+See [MITM](#mitm).
+
+### MITM
+
+Man In The Middle. A "bad actor" attempting to listen to and ideally
+modify a secure communication between two parties.
+
 ## N
 
 ## O
@@ -295,6 +304,14 @@ Virtual Private Cloud.
 ## Y
 
 ## Z
+
+### `Zstandard`
+
+A [compression algorithm](https://en.wikipedia.org/wiki/Zstandard).
+
+### `zstd`
+
+See [`Zstandard`](#zstandard).
 
 ---
 
