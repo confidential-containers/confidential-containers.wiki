@@ -3,7 +3,7 @@
 > **Note:**
 >
 > Many terms not defined here are defined in the
-> [Kata Containers glossary](https://github.com/kata-containers/kata-containers/wiki/Glossary)
+> [Kata Containers glossary](https://github.com/kata-containers/kata-containers/wiki/Glossary).
 
 ---
 
