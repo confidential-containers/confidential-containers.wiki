@@ -201,6 +201,11 @@ Encrypts all CPU register contents when a VM stops running.
 
 AMD's Secure Nested Paging.
 
+### SGX
+
+See
+[SGX in the Kata Containers Glossary](https://github.com/kata-containers/kata-containers/wiki/Glossary#sgx).
+
 ### SHA
 
 Secure Hashing Algorithm. A family of cryptographic hash functions.
@@ -232,8 +237,7 @@ Transparent Data Encryption for databases.
 
 ### TEE
 
-Trusted Execution Environment such as a [TPM](#tpm) or
-[SGX](https://github.com/kata-containers/kata-containers/wiki/Glossary#sgx).
+Trusted Execution Environment such as a [TPM](#tpm) or [SGX](#sgx).
 
 ### TPM
 
