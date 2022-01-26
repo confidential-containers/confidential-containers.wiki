@@ -70,7 +70,7 @@ Globally Unique Identifier.
 
 Homomorphic Encryption.
 
-# HKD
+### HKD
 
 Host Key Document. IBM specific host certificate.
 
