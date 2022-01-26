@@ -340,6 +340,10 @@ system to be attested.
 
 Unified Extensible Firmware Interface.
 
+### UUID
+
+Universally Unique Identifier.
+
 ## V
 
 ### VPC
