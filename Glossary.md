@@ -54,6 +54,10 @@ Certificate Authority.
 
 Configuration Firmware Volume.
 
+### CNCF
+
+[Cloud Native Computing Foundation](https://www.cncf.io).
+
 ### CNS
 
 Cloud Native Security.
