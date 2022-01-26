@@ -289,6 +289,10 @@ Secure Hashing Algorithm. A family of cryptographic hash functions.
 
 Trusted Boot.
 
+### TDVF
+
+[TDX](#tdx) Virtual Firmware.
+
 ### TCB
 
 Trusted Computing Base.
@@ -300,6 +304,11 @@ Trust Domain.
 ### TDE
 
 Transparent Data Encryption for databases.
+
+### TDX
+
+See
+[TDX in the Kata Containers Glossary](https://github.com/kata-containers/kata-containers/wiki/Glossary#tdx).
 
 ### TEE
 
