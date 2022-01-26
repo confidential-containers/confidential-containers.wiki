@@ -58,6 +58,10 @@ Extensible Firmware Interface.
 
 ## F
 
+## FW
+
+Firmware.
+
 ## G
 
 ### GOP
@@ -81,6 +85,10 @@ Host Key Document. IBM specific host certificate.
 ### HSM
 
 Hardware Security Module.
+
+### HW-TEE
+
+Hardware-based [TEE](#tee).
 
 ## I
 
