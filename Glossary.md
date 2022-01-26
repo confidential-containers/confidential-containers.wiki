@@ -160,7 +160,8 @@ Key Broker Client (a KBS client).
 
 ### KBS 
 
-Key Broker Service.
+Key Broker Service. A trusted service that has been verified by
+[AA](#aa).
 
 ### KEK
 
