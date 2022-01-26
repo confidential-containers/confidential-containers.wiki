@@ -60,6 +60,10 @@ Extensible Firmware Interface.
 
 ## G
 
+### GOP
+
+Graphics Output Protocol.
+
 ### GUID
 
 Globally Unique Identifier.
@@ -162,6 +166,10 @@ Public Key Infrastructure.
 ### PLBCO
 
 Private Layer Block Cipher Options.
+
+### PSP
+
+Platform Security Processor.
 
 ## Q
 
