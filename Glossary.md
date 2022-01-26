@@ -164,8 +164,8 @@ Independent Software Vendor.
 
 ### KBC
 
-Key Broker Client (a KBS client).
-
+Key Broker Client. A KBC is a module of the [Attestation Agent](#AA) and a client of a [KBS](#KBS). A KBC carries out whatever operations are required from a guest to facilitate a measurement and receives secrets from a trusted [KBS](#KBS). An _online_ KBC creates a persistent secure connection with a KBS that can be used to receive secrets for the duration of the guest. An _offline_ KBC does not have a persistent secure connection and instead relies on secret material injected at startup or provided via a secure boot image.
+ 
 ### KBS 
 
 Key Broker Service. A trusted service that has been verified by
