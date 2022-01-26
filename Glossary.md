@@ -91,6 +91,7 @@ Infrastructure as a Service
 ### Intel SECL-DC
 
 [Intel Security Libraries for Data Center](https://github.com/intel-secl).
+An open-source remote attestation implementation.
 
 ### ISECL
 
