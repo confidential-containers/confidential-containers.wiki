@@ -28,6 +28,10 @@ A user space authentication service.
 
 ## C
 
+### CA
+
+Certificate Authority.
+
 ### CC
 
 [Confidential Containers](https://github.com/confidential-containers).
@@ -48,9 +52,17 @@ Cloud Service Provider or Cryptographic Service Provider.
 
 Enclave Attestation Architecture.
 
+### EFI
+
+Extensible Firmware Interface.
+
 ## F
 
 ## G
+
+### GUID
+
+Globally Unique Identifier.
 
 ## H
 
@@ -61,6 +73,10 @@ Homomorphic Encryption.
 # HKD
 
 Host Key Document. IBM specific host certificate.
+
+### HSM
+
+Hardware Security Module.
 
 ## I
 
@@ -94,6 +110,18 @@ Key Broker Service.
 
 Key Encryption Key.
 
+### KMIP
+
+[Key Management Interoperability Protocol](https://en.wikipedia.org/wiki/Key_Management_Interoperability_Protocol).
+
+### KMS
+
+Key Management Service.
+
+### KPP
+
+Key Provider Protocol.
+
 ## L
 
 ### LEK
@@ -124,7 +152,12 @@ control for cloud native environments.
 
 ### PKCS
 
-Public Key Cryptography Standard.
+A family of Public Key Cryptography Standards, and example being
+PKCS#11.
+
+### PKI
+
+Public Key Infrastructure.
 
 ### PLBCO
 
@@ -146,6 +179,10 @@ from one another.
 
 [AMD's Secure Encrypted Virtualization-Encrypted State](https://developer.amd.com/sev).
 Encrypts all CPU register contents when a VM stops running.
+
+### SEV-SNP
+
+AMD's Secure Nested Paging.
 
 ### SHA
 
@@ -170,6 +207,10 @@ Trusted Computing Base.
 
 Trust Domain.
 
+### TDE
+
+Transparent Data Encryption for databases.
+
 ### TEE
 
 Trusted Execution Environment.
@@ -187,7 +228,15 @@ system to be attested.
 
 ## U
 
+### UEFI
+
+Unified Extensible Firmware Interface.
+
 ## V
+
+### VPC
+
+Virtual Private Cloud.
 
 ## W
 
