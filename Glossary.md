@@ -127,6 +127,10 @@ Hardware-based [TEE](#tee).
 
 Infrastructure as a Service.
 
+### Image specification
+
+The [OCI Image Format specification](https://github.com/opencontainers/image-spec/blob/main/spec.md).
+
 ### Intel SECL-DC
 
 [Intel Security Libraries for Data Center](https://github.com/intel-secl).
