@@ -232,7 +232,8 @@ Transparent Data Encryption for databases.
 
 ### TEE
 
-Trusted Execution Environment.
+Trusted Execution Environment such as a [TPM](#tpm) or
+[SGX](https://github.com/kata-containers/kata-containers/wiki/Glossary#sgx).
 
 ### TPM
 
