@@ -317,7 +317,8 @@ See
 
 ### TEE
 
-Trusted Execution Environment such as a [TPM](#tpm) or [SGX](#sgx).
+Trusted Execution Environment such as a [TPM](#tpm), [SGX](#sgx),
+[TDX](#tdx) or [SEV](#sev).
 
 ### TLS
 
