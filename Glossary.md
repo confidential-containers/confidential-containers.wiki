@@ -278,7 +278,8 @@ Encrypts all CPU register contents when a VM stops running.
 
 ### SEV-SNP
 
-AMD's Secure Nested Paging.
+AMD's Secure Nested Paging. SEV-SNP extends SEV-ES to provide integrity protection for memory pages.
+Unlike SEV-ES, SEV-SNP provides an attestation report to the guest at runtime.
 
 ### SGX
 
