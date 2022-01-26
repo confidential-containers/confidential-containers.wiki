@@ -168,8 +168,7 @@ Key Broker Client. A KBC is a module of the [Attestation Agent](#AA) and a clien
  
 ### KBS 
 
-Key Broker Service. A trusted service that has been verified by
-[AA](#aa).
+Key Broker Service. A trusted service that verifies guest measurements and conditionally provides secrets to a [KBC](#KBS).
 
 ### KEK
 
