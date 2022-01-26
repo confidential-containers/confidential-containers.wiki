@@ -46,6 +46,10 @@ Certificate Authority.
 
 [Confidential Containers](https://github.com/confidential-containers).
 
+### CFV
+
+Configuration Firmware Volume.
+
 ### CNS
 
 Cloud Native Security.
@@ -76,7 +80,11 @@ Enclave Held Data.
 
 ## F
 
-## FW
+### FV
+
+See [CFV](#cfv).
+
+### FW
 
 Firmware.
 
