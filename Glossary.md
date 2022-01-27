@@ -221,7 +221,7 @@ See [MITM](#mitm).
 ### MITM
 
 Man In The Middle. A "bad actor" (malicious entity) attempting to
-listen to and ideally modify a secure communication between two
+listen to and possibly modify a secure communication between two
 parties.
 
 ## N
