@@ -22,7 +22,14 @@
 ### AA
 
 [Attestation agent](https://github.com/confidential-containers/attestation-agent).
-A user space authentication service. The Attestation Agent provides secrets to guest user space after facilitating the measurement of the guest. Usually these secrets are container decryption keys used by [ocicrypt-rs](https://github.com/containers/ocicrypt-rs) to decrypt confidential workloads. The Attestation Agent has a modular interface that supports many different [Key Broker Clients](#KBC) (KBCs). KBCs carry out secret provisioning in conjunction with a trusted [Key Broker Server](KBS) (KBS).
+A user space authentication service. The Attestation Agent provides
+secrets to guest user space after facilitating the measurement of the
+guest. Usually these secrets are container decryption keys used by
+[`ocicrypt-rs`](https://github.com/containers/ocicrypt-rs) to decrypt
+confidential workloads. The Attestation Agent has a modular interface
+that supports many different [Key Broker Clients](#kbc) (KBCs). KBCs
+carry out secret provisioning in conjunction with a trusted
+[Key Broker Server](#kbs) (KBS).
 
 ### AE
 
@@ -105,7 +112,7 @@ Galois/Counter Mode.
 ### GOP
 
 - Graphics Output Protocol.
-- Guest Owner Proxy. Another term for [KBS](#KBS)
+- Guest Owner Proxy. Another term for [KBS](#kbs).
 
 ### GUID
 
@@ -164,11 +171,19 @@ Independent Software Vendor.
 
 ### KBC
 
-Key Broker Client. A KBC is a module of the [Attestation Agent](#AA) and a client of a [KBS](#KBS). A KBC carries out whatever operations are required from a guest to facilitate a measurement and receives secrets from a trusted [KBS](#KBS). An _online_ KBC creates a persistent secure connection with a KBS that can be used to receive secrets for the duration of the guest. An _offline_ KBC does not have a persistent secure connection and instead relies on secret material injected at startup or provided via a secure boot image.
+Key Broker Client. A KBC is a module of the [Attestation Agent](#aa)
+and a client of a [KBS](#kbs). A KBC carries out whatever operations
+are required from a guest to facilitate a measurement and receives
+secrets from a trusted [KBS](#kbs). An _online_ KBC creates a
+persistent secure connection with a KBS that can be used to receive
+secrets for the duration of the guest. An _offline_ KBC does not have
+a persistent secure connection and instead relies on secret material
+injected at startup or provided via a secure boot image.
  
 ### KBS 
 
-Key Broker Service. A trusted service that verifies guest measurements and conditionally provides secrets to a [KBC](#KBC).
+Key Broker Service. A trusted service that verifies guest measurements
+and conditionally provides secrets to a [KBC](#kbc).
 
 ### KEK
 
