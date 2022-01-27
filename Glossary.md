@@ -97,7 +97,7 @@ Enclave Held Data.
 
 ### FV
 
-See [CFV](#cfv).
+Firmware Volume. See [CFV](#cfv).
 
 ### FW
 
