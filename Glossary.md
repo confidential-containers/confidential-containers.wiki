@@ -5,7 +5,7 @@
 > Many terms not defined here are defined in the
 > [Kata Containers glossary](https://github.com/kata-containers/kata-containers/wiki/Glossary).
 >
-> See also the [Acronyms][Acronyms.md]
+> See also the [Acronyms](Acronyms.md)
 
 ---
 
