@@ -111,7 +111,7 @@ see also UUID
 Infrastructure as a Service.
 
 ### ISECL
-[Intel security libraries for the datacenter](Glossary.md#intel-security-libraries-for-the-datacenter)
+[Intel Security Libraries for the Data Center](Glossary.md#intel-security-libraries-for-the-data-center)
 
 ### ISV
 [Independent Software Vendor](https://en.wikipedia.org/wiki/Independent_software_vendor)
@@ -202,7 +202,7 @@ policy-based control for cloud native environments.
 
 ## S
 
-**SECL-DC** [Intel security libraries for the datacenter](Glossary.md#intel-security-libraries-for-the-datacenter)
+**SECL-DC** [Intel Security Libraries for the Data Center](Glossary.md#intel-security-libraries-for-the-data-center)
 
 ### SEV
 [AMD's Secure Encrypted Virtualization](https://developer.amd.com/sev).
@@ -211,7 +211,7 @@ and the hypervisor from one another.
 
 **SEV-ES** [AMD's Secure Encrypted Virtualization-Encrypted State](https://www.amd.com/system/files/TechDocs/Protecting%20VM%20Register%20State%20with%20SEV-ES.pdf)
 Adds CPU state integrity protection to SEV by encrypting all CPU register
-contents in the hypervisor-accesible state.
+contents in the hypervisor-accessible state.
 
 **SEV-SNP** [AMD's Secure Encrypted Virtualization Secure Nested Paging](https://www.amd.com/system/files/TechDocs/SEV-SNP-strengthening-vm-isolation-with-integrity-protection-and-more.pdf).
 SEV-SNP extends SEV-ES to provide integrity protection for memory pages,

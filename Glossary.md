@@ -296,7 +296,7 @@ control for cloud native environments.
 
 ### Platform Configuration Register
 
-### Platform `Diffie-Hellman` Key
+### Platform Diffie-Hellman Key
 
 ### Public Key Cryptographic Standard
 
