@@ -32,7 +32,7 @@ as well as about the workload running in it.
 
 A user space authentication service.
 
-The [Attestation Agent]((https://github.com/confidential-containers/attestation-agent))
+The [Attestation Agent](https://github.com/confidential-containers/attestation-agent)
 provides secrets to guest user space after facilitating the measurement of the
 guest. Usually these secrets are container decryption keys used by
 [`ocicrypt-rs`](https://github.com/containers/ocicrypt-rs) to decrypt
@@ -73,7 +73,7 @@ of confidential computing through open collaboration.
 
 ### Configuration Firmware Volume
 
-In [Intel TDX Virtual Firmware][tdx-virtual-firwmare], a configuration volume
+In [Intel TDX Virtual Firmware](#tdx-virtual-firmware), a configuration volume
 measured at runtime, to include all the provisioned data.
 
 ### Cloud Native Computing Foundation
@@ -136,7 +136,7 @@ A storage volume accessible by the firmware. See [Configuration Firmware Volume]
 
 [Firmware](https://en.wikipedia.org/wiki/Firmware) is low-level control software
 for a particular device or platform. In the case of confidential containers, two
-pieces of firmware are particulary relevant: the host platform firmware, which
+pieces of firmware are particularly relevant: the host platform firmware, which
 provides services necessary to establish a
 [trusted execution environment](#trusted-execution-environment), and the guest
 firmware, part of the initial guest boot sequence, which, depending on the
@@ -147,11 +147,11 @@ platform, may need to provide secrets to the guest or be part of the
 
 ### Galois/Counter Mode
 
-TODO: Add explanation of relevance for CC
+TODO: Add explanation of relevance for CC.
 
 ### Graphics Output Protocol
 
-TODO: Add explanation of relevance for CC
+TODO: Add explanation of relevance for CC.
 
 ### Guest Owner Proxy
 
@@ -161,7 +161,7 @@ Another term for [Key broker service](#key-broker-service).
 
 ### Homomorphic Encryption
 
-TODO: Add explanation of relevance for CC
+TODO: Add explanation of relevance for CC.
 
 ### Host Key Document
 
@@ -181,22 +181,21 @@ Hardware-based [trusted execution environment](#trusted-execution-environment).
 
 ### Infrastructure as a Service.
 
-TODO: Add explanation of relevance for CC
+TODO: Add explanation of relevance for CC.
 
 ### Image specification
 
 In the context of confidential containers, this usually refers to the
 [OCI Image Format specification](https://github.com/opencontainers/image-spec/blob/main/spec.md).
 
-### Intel Security Libraries for the Datactenr
+### Intel Security Libraries for the Data Center
 
 [Intel Security Libraries for Data Center](https://github.com/intel-secl), also
 known as SECL-DC or ISECL, is an open-source remote attestation implementation.
 
 ### Independent Software Vendor
 
-TODO: Add explanation of relevance for CC
-
+TODO: Add explanation of relevance for CC.
 
 ## J
 
@@ -281,14 +280,14 @@ and possibly modify a secure communication between two parties.
 
 ### Original Equipment Manufacturer
 
-TODO: Add explanation of relevance for CC
+TODO: Add explanation of relevance for CC.
 
 ### Open Policy Agent
 
 The [Open Policy Agent](https://www.openpolicyagent.org) is a policy-based
 control for cloud native environments.
 
-### Open VM firwmare
+### Open VM firmware
 
 [Open VM Firmware](https://wiki.ubuntu.com/UEFI/OVMF) is a specific
 [UEFI](#uefi) firmware used by hypervisors.
@@ -297,7 +296,7 @@ control for cloud native environments.
 
 ### Platform Configuration Register
 
-### Platform Diffie-Hellman Key.
+### Platform `Diffie-Hellman` Key
 
 ### Public Key Cryptographic Standard
 
@@ -336,7 +335,7 @@ Two variants relevant to confidential variants are:
 
 - **SEV-ES** [AMD's Secure Encrypted Virtualization-Encrypted State](https://www.amd.com/system/files/TechDocs/Protecting%20VM%20Register%20State%20with%20SEV-ES.pdf)
 Adds CPU state integrity protection to SEV by encrypting all CPU register
-contents in the hypervisor-accesible state.
+contents in the hypervisor-accessible state.
 
 - **SEV-SNP** [AMD's Secure Encrypted Virtualization Secure Nested Paging](https://www.amd.com/system/files/TechDocs/SEV-SNP-strengthening-vm-isolation-with-integrity-protection-and-more.pdf).
 SEV-SNP extends SEV-ES to provide integrity protection for memory pages,
@@ -354,7 +353,7 @@ A secure hash algorithm (SHA) is a family of cryptographically-secure hash funct
 
 ### Secure Memory Encryption
 
-TODO: Add explanation of relevance for CC
+TODO: Add explanation of relevance for CC.
 
 ## T
 
@@ -369,7 +368,7 @@ TODO: Add explanation of relevance for CC
 ### Transparent Data Encryption
 
 [Transparent Data Encryption](https://en.wikipedia.org/wiki/Transparent_data_encryption)
-TODO: Add explanation of relevance for CC
+TODO: Add explanation of relevance for CC.
 
 ### Trust Domain Extensions
 
@@ -384,7 +383,7 @@ such as can be setup using a [TPM](#trusted-platform-module), [SGX](#sgx), [TDX]
 
 ### Transport Layer Security
 
-TODO: Add explanation of relevance for CC
+TODO: Add explanation of relevance for CC.
 
 ### Trusted Platform Module
 
@@ -407,13 +406,13 @@ system to be attested.
 
 ### Universally Unique Identifier
 
-TODO: Add explanation of relevance for CC
+TODO: Add explanation of relevance for CC.
 
 ## V
 
 ### Virtual Private Cloud
 
-TODO: Add explanation of relevance for CC
+TODO: Add explanation of relevance for CC.
 
 ## W
 
@@ -427,7 +426,7 @@ TODO: Add explanation of relevance for CC
 
 A [compression algorithm](https://en.wikipedia.org/wiki/Zstandard).
 
-TODO: Add explanation of relevance for CC
+TODO: Add explanation of relevance for CC.
 
 ### `zstd`
 
