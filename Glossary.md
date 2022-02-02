@@ -81,6 +81,24 @@ of confidential computing through open collaboration.
 In [Intel TDX Virtual Firmware](#tdx-virtual-firmware), a configuration volume
 measured at runtime, to include all the provisioned data.
 
+### Container Signature
+
+Another name for the [Container Image Signature File](#container-image-signature-file).
+
+### Container Image Signature File
+
+The result of the [signing](#signing) process.
+
+Contains two artefacts:
+
+- JSON payload
+- OpenPGP cryptographic signature of JSON payload created by signing
+  the JSON payload using the owner's [private key](#private-key).
+
+Once created, this will either live in a [registry](#registry) along
+with the [Encrypted Container Image](#encrypted-container-image), or
+in a [`sigstore`](#sigstore).
+
 ### Cloud Native Computing Foundation
 
 The [Cloud Native Computing Foundation](https://www.cncf.io) (CNCF) serves as
@@ -417,12 +435,17 @@ accessible remotely.
 
 [Remote Attestation Procedures](https://datatracker.ietf.org/doc/html/draft-ietf-rats-architecture-12.txt) (RATS)
 
-
 ## S
 
 ### Signature Claim File
 
-FIXME.
+Another name for the
+[Container Image Signature File](#container-image-signature-file).
+
+### `Sigstore`
+
+A signature store. This may be a container [registry](#registry) or a
+separate storage facility (even a local directory).
 
 ### Secure Encrypted Virtualization
 
