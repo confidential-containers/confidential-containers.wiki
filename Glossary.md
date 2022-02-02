@@ -247,6 +247,8 @@ Proxy](#guest-owner-proxy).
 The public key used to encrypt the [symmetric key](#symmetric-key) which is used to encrypt and
 decrypt an image.
 
+See [Encrypted Container Image](#encrypted-container-image).
+
 ### Key Management Interoperability Protocol
 
 The [Key Management Interoperability Protocol](https://en.wikipedia.org/wiki/Key_Management_Interoperability_Protocol)
