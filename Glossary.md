@@ -110,6 +110,26 @@ possibly with the benefit of hardware acceleration.
 
 ## D
 
+### Decryption
+
+Generally refers to decoding the encrypted layers in an
+[Encrypted Container Image](#encrypted-container-image).
+
+Before the image can be decrypted it needs to be pulled (downloaded)
+from an image registry.
+
+When the encrypted image is available locally, only the intended
+recipient of the image will be able to decrypt it since the encrypted
+layers of the image were created using the recipients [public
+key](#public-key) and only the recipient has the corresponding
+[private key](#private-key).
+
+### Distribution
+
+Generally refers to uploading an
+[Encrypted Container Image](#encrypted-container-image) to an image
+repository.
+
 ### Docker Content Trust
 
 [Alternative image validation technology](https://docs.docker.com/engine/security/trust)
@@ -132,12 +152,20 @@ A container image based on the [OCI](Acronyms#oci)
 [image specification](#image-specification) but with the addition of
 encrypted layer metadata.
 
+See [Encryption](#encryption) and [Decryption](#decryption).
+
+### Encryption
+
+Generally refers to encoding one or more layers in an
+[Encrypted Container Image](#encrypted-container-image).
+
 A [symmetric key](#symmetric-key) is generated and the image layer(s)
-encrypted with it. The symmetric key is then [wrapped](#wrapped-key)
+encrypted with it to form an
+[Encrypted Container Image](#encrypted-container-image).
+The symmetric key is then [wrapped](#wrapped-key)
 using a [public key](#public-key) of the recipient of the image. The
-encrypted image and the wrapped key can then be uploaded to a public registry, but only the recipient
-will be able to use the image since only they are able to decrypt the
-images encrypted layers with their [private key](#private-key).
+encrypted image and the wrapped key can then be uploaded to a public
+registry ([distribution](#distribution)).
 
 ### Extensible Firmware Interface
 
@@ -272,10 +300,15 @@ is an extensible communication protocol to exchange cryptographic keys with a
 A [key management](https://en.wikipedia.org/wiki/Key_management) service
 facilitates the storage, management and exchange of cryptographic keys.
 
+### Key Provider Program
+
+An application that implements the
+[Key Provider Protocol](#key-provider-protocol).
+
 ### Key Provider Protocol
 
 The [Key Provider Protocol](https://github.com/containers/ocicrypt/blob/main/docs/keyprovider.md)
-
+defines how a [Wrapped key](#wrapped-key) is created.
 
 ## L
 
@@ -515,6 +548,7 @@ TODO: Add explanation of relevance for CC.
 ### Wrapped key
 
 A cryptographic key that has been encrypted using another [private key](#private-key).
+The protocol used is defined by the [Key Provider Protocol](#key-provider-protocol).
 
 ## X
 
