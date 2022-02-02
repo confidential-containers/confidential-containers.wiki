@@ -420,6 +420,10 @@ accessible remotely.
 
 ## S
 
+### Signature Claim File
+
+FIXME.
+
 ### Secure Encrypted Virtualization
 
 [AMD's Secure Encrypted Virtualization](https://developer.amd.com/sev) (SEV)

@@ -245,6 +245,10 @@ a family of cryptographically secure hash functions.
 Traditionally, this can also refer to [Subject Matter Expert](https://en.wikipedia.org/wiki/Subject-matter_expert)
 or [Small / Medium sized Enterprise](https://en.wikipedia.org/wiki/Small_and_medium-sized_enterprises)
 
+### SVM
+
+Secure [VM](#vm)'s.
+
 ## T
 
 ### TB
