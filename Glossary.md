@@ -553,6 +553,10 @@ A Linux kernel `iSCSI` target (server):
 
 ### Trusted Boot
 
+### Trusted Domain Extensions
+
+See [TDX in the Kata Containers Glossary](https://github.com/kata-containers/kata-containers/wiki/Glossary#tdx).
+
 ### TDX Virtual Firmware
 
 ### Trusted Computing Base.

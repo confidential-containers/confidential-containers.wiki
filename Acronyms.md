@@ -275,8 +275,8 @@ or [Small / Medium sized Enterprise](https://en.wikipedia.org/wiki/Small_and_med
 [TDX Virtual Firmware](Glossary#tdx-virtual-firmware)
 
 ### TDX
-[Intel Trusted Domain Extensions](Glossary#trusted-domain-extensions),
-see [TDX in the Kata Containers Glossary](https://github.com/kata-containers/kata-containers/wiki/Glossary#tdx).
+
+[Intel Trusted Domain Extensions](Glossary#trusted-domain-extensions).
 
 ### TEE
 [Trusted Execution Environment](https://en.wikipedia.org/wiki/Trusted_execution_environment),
