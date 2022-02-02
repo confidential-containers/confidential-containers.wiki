@@ -116,6 +116,12 @@ A secure set of resources.
 A set of mechanisms, initially defined in [Inclavare Containers](https://inclavare-containers.io/en/),
 to perform [attestation](#attestation) across enclaves.
 
+### Encrypted Container Image
+
+A container image based on the [OCI](Acronyms#oci)
+[image specification](#image-specification) but with the addition of
+encrypted layer metadata.
+
 ### Extensible Firmware Interface
 
 The [Extensible Firmware Interface](https://en.wikipedia.org/wiki/Unified_Extensible_Firmware_Interface#Intel_EFI)
@@ -393,6 +399,11 @@ A secure hash algorithm (SHA) is a family of cryptographically-secure hash funct
 ### Secure Memory Encryption
 
 TODO: Add explanation of relevance for CC.
+
+### Symmetric encryption
+
+A form of cryptographic encryption which uses the same (symmetric) [key](#symmetric-key) for
+encryption as decryption.
 
 ### Symmetric key
 
