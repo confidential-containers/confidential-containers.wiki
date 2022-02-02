@@ -471,6 +471,10 @@ See [Container Image Registry](#container-image-registry).
 
 ## S
 
+### Secure Execution for Linux
+
+IBM SE is a hardware-based security technology built into IBM Z & LinuxONE systems.
+
 ### Signature Claim File
 
 Another name for the
