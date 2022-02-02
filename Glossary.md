@@ -407,6 +407,11 @@ TODO: Add explanation.
 
 ## R
 
+### Registry
+
+A searchable collection of container images. May be local or
+accessible remotely.
+
 ### Remote attestation procedures
 
 [Remote Attestation Procedures](https://datatracker.ietf.org/doc/html/draft-ietf-rats-architecture-12.txt) (RATS)
