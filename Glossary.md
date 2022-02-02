@@ -43,9 +43,23 @@ The [Attestation Agent](https://github.com/confidential-containers/attestation-a
 provides secrets to guest user space after facilitating the measurement of the
 guest. Usually these secrets are container decryption keys used by
 [`ocicrypt-rs`](https://github.com/containers/ocicrypt-rs) to decrypt
-confidential workloads. The Attestation Agent has a modular interface that
-supports many different [Key Broker Clients](#key-broker-client) (KBCs). KBCs carry out secret
-provisioning in conjunction with a trusted [Key Broker Server](#key-broker-service) (KBS).
+confidential workloads.
+
+The Attestation Agent has a modular interface that supports many
+different [Key Broker Clients](#key-broker-client) (KBCs). KBCs carry
+out secret provisioning in conjunction with a trusted
+[Key Broker Service](#key-broker-service) (KBS):
+
+- [Encryption](#encryption)
+
+  Obtains the [Key Encryption Key](#key-encryption-key) from the KBS.
+
+- [Decryption](#decryption)
+
+  Requests that the KBS decrypt the encrypted payload stored in the
+  image layer annotation.
+
+See [Encrypted Container Image](#encrypted-container-image).
 
 ### Authenticated Encryption
 
@@ -164,6 +178,11 @@ A secure set of resources.
 
 A set of mechanisms, initially defined in [Inclavare Containers](https://inclavare-containers.io/en/),
 to perform [attestation](#attestation) across enclaves.
+
+Allows a secure and trusted [TLS](Acronyms#tls) channel to be
+established between the Key Broker Client ([KBC](Acronyms#kbc)) and
+the Key Broker Service ([KBS](Acronyms#kbs)). The TLS channel is used
+to send the decryption key of the encryption container image.
 
 ### Encrypted Container Image
 
@@ -303,8 +322,8 @@ Proxy](#guest-owner-proxy).
 
 ### Key Encryption Key
 
-The public key used to encrypt the [symmetric key](#symmetric-key) which is used to encrypt and
-decrypt an image.
+The [KEK](Acronyms#kek) is the public key used to encrypt the
+[symmetric key](#symmetric-key) which is used to encrypt and decrypt an image.
 
 See [Encrypted Container Image](#encrypted-container-image).
 
