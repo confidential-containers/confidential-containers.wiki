@@ -468,7 +468,7 @@ See [public key](#public-key) and [private key](#private-key).
 
 ### Public Key Infrastructure
 
-TODO: Add explanation.
+PKI is a system for managing digital certificates.
 
 ### Pull
 
@@ -630,7 +630,9 @@ such as can be setup using a [TPM](#trusted-platform-module), [SGX](Glossary#sgx
 
 ### Transport Layer Security
 
-TODO: Add explanation of relevance for CC.
+Cryptographic protocol used to provide a secure channel over a
+computer network. Used by the
+[Enclave Attestation Architecture](#enclave-attestation-architecture).
 
 ### Trusted Platform Module
 
