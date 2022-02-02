@@ -409,7 +409,8 @@ TODO: Add explanation.
 
 ### Registry
 
-A searchable collection of container images. May be local or
+A searchable collection of container images such as
+https://hub.docker.com and https://quay.io. May be local or
 accessible remotely.
 
 ### Remote attestation procedures
