@@ -75,6 +75,10 @@ that allows the recipient to check the integrity of both the encrypted and unenc
 
 ## C
 
+### CIR
+
+[Container Image Registry](Glossary#container-image-registry).
+
 ### Confidential Computing
 
 A form of computing that [protects in-use data](https://spectrum.ieee.org/what-is-confidential-computing),
