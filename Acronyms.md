@@ -59,6 +59,10 @@
 
 Another term for [CC](#cc).
 
+### CSI
+
+[Container Storage Interface](Glossary#container-storage-interface).
+
 ### CSP
 [Cloud Service Provider](https://www.redhat.com/en/topics/cloud-computing/what-are-cloud-providers) or [Cryptographic Service Provider](https://www.easytechjunkie.com/what-is-a-cryptographic-service-provider.htm)
 

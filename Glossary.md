@@ -102,10 +102,6 @@ A searchable collection of container images such as
 https://hub.docker.com and https://quay.io. May be local or
 accessible remotely.
 
-### Container Signature
-
-Another name for the [Container Image Signature File](#container-image-signature-file).
-
 ### Container Image Signature File
 
 The result of the [signing](#signing) process.
@@ -141,6 +137,14 @@ can reduce business process costs when compared to on-premise IT.
 
 Working with potentially untrusted infrastructure provided by cloud service
 providers is an important design objective for confidential containers.
+
+### Container Signature
+
+Another name for the [Container Image Signature File](#container-image-signature-file).
+
+### Container Storage Interface
+
+Extensible volume layer for Kubernetes.
 
 ### Cryptographic Service Provider
 
