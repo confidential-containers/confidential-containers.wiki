@@ -33,6 +33,8 @@ resource. In the case of confidential containers, attestation offers guarantees
 to the owner about the [execution environment](#trusted-execution-environment)
 as well as about the workload running in it.
 
+See [Attestation agent](#attestation-agent).
+
 ### Attestation agent
 
 A user space authentication service.
@@ -44,7 +46,6 @@ guest. Usually these secrets are container decryption keys used by
 confidential workloads. The Attestation Agent has a modular interface that
 supports many different [Key Broker Clients](#key-broker-client) (KBCs). KBCs carry out secret
 provisioning in conjunction with a trusted [Key Broker Server](#key-broker-service) (KBS).
-
 
 ### Authenticated Encryption
 
@@ -133,13 +134,13 @@ possibly with the benefit of hardware acceleration.
 Generally refers to decoding the encrypted layers in an
 [Encrypted Container Image](#encrypted-container-image).
 
-Before the image can be decrypted it needs to be pulled (downloaded)
+Before the image can be decrypted it needs to be [pulled](#pull)
 from an image registry.
 
 When the encrypted image is available locally, only the intended
 recipient of the image will be able to decrypt it since the encrypted
-layers of the image were created using the recipients [public
-key](#public-key) and only the recipient has the corresponding
+layers of the image were created using the recipients
+[public key](#public-key) and only the recipient has the corresponding
 [private key](#private-key).
 
 ### Distribution
@@ -379,6 +380,12 @@ control for cloud native environments.
 
 ### Platform Diffie-Hellman Key
 
+### Policy File
+
+A JSON file called `policy.json` which is a required artefact that
+specifies how [Encrypted Container Images](#encrypted-container-image)
+are [pulled](#pull) from a [registry](#registry).
+
 ### Protected Execution Facility
 
 IBM Power 9 feature that enables [SVM](Acronyms#svm)'s.
@@ -392,6 +399,10 @@ See [public key](#public-key) and [private key](#private-key).
 ### Public Key Infrastructure
 
 TODO: Add explanation.
+
+### Pull
+
+Refers to downloading an image from a [registry](#registry).
 
 ### Private key
 
