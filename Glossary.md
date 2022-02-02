@@ -5,7 +5,7 @@
 > Many terms not defined here are defined in the
 > [Kata Containers glossary](https://github.com/kata-containers/kata-containers/wiki/Glossary).
 >
-> See also the [Acronyms](Acronyms.md)
+> See also the [Acronyms](Acronyms) page.
 
 ---
 
@@ -233,6 +233,9 @@ Proxy](#guest-owner-proxy).
 
 ### Key Encryption Key
 
+The public key used to encrypt the symmetric key which is used to encrypt and
+decrypt an image.
+
 ### Key Management Interoperability Protocol
 
 The [Key Management Interoperability Protocol](https://en.wikipedia.org/wiki/Key_Management_Interoperability_Protocol)
@@ -244,11 +247,9 @@ is an extensible communication protocol to exchange cryptographic keys with a
 A [key management](https://en.wikipedia.org/wiki/Key_management) service
 facilitates the storage, management and exchange of cryptographic keys.
 
-
 ### Key Provider Protocol
 
 The [Key Provider Protocol](https://github.com/containers/ocicrypt/blob/main/docs/keyprovider.md)
-
 
 
 ## L
@@ -290,7 +291,7 @@ control for cloud native environments.
 ### Open VM firmware
 
 [Open VM Firmware](https://wiki.ubuntu.com/UEFI/OVMF) is a specific
-[UEFI](#uefi) firmware used by hypervisors.
+[UEFI](#unified-extensible-firmware-interface) firmware used by hypervisors.
 
 ## P
 

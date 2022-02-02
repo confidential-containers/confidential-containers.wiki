@@ -4,6 +4,8 @@
 >
 > Many terms not defined here are defined in the
 > [Kata Containers glossary](https://github.com/kata-containers/kata-containers/wiki/Glossary).
+>
+> See also the [Glossary](Glossary) page.
 
 ---
 
@@ -22,7 +24,7 @@
 ### AA
 
 
-[Attestation agent](Glossary.md#attestation-agent)
+[Attestation agent](Glossary#attestation-agent)
 
 ### AE
 [Authenticated Encryption](https://en.wikipedia.org/wiki/Authenticated_encryption)
@@ -45,7 +47,7 @@
 [Confidential Computing Consortium](https://confidentialcomputing.io)
 
 ### CFV
-[Configuration Firmware Volume](Glossary.md#cfv)
+[Configuration Firmware Volume](Glossary#cfv)
 
 ### CNCF
 [Cloud Native Computing Foundation](https://www.cncf.io)
@@ -64,18 +66,18 @@
 [End to end](https://en.wikipedia.org/wiki/End-to-end)
 
 ### EAA
-[Enclave Attestation Architecture](Glossary.md#enclave-attestation-architecture)
+[Enclave Attestation Architecture](Glossary#enclave-attestation-architecture)
 
 ### EFI
 [Extensible Firmware Interface](https://en.wikipedia.org/wiki/Unified_Extensible_Firmware_Interface)
 
 ### EHD
-[Enclave Held Data](Glossary.md#enclave-held-data)
+[Enclave Held Data](Glossary#enclave-held-data)
 
 ## F
 
 ### FV
-Firmware Volume, See [Configuration Firmware Volume](Glossary.md#configuration-firmware-volume)
+Firmware Volume, See [Configuration Firmware Volume](Glossary#configuration-firmware-volume)
 
 ### FW
 Firmware
@@ -86,7 +88,7 @@ Firmware
 [Galois/Counter Mode](https://en.wikipedia.org/wiki/Galois/Counter_Mode)
 
 ### GOP
-[Guest owner proxy](Glossary.md#guest-owner-proxy), another term for [Key Broker Service](Glossary.md#key-broker-service). In the context of EFI firmware, refers to [Graphics output protocol](https://edk2-docs.gitbook.io/edk-ii-uefi-driver-writer-s-guide/23_graphics_driver_design_guidelines/232_graphics_output_protocol_implementation)
+[Guest owner proxy](Glossary#guest-owner-proxy), another term for [Key Broker Service](Glossary#key-broker-service). In the context of EFI firmware, refers to [Graphics output protocol](https://edk2-docs.gitbook.io/edk-ii-uefi-driver-writer-s-guide/23_graphics_driver_design_guidelines/232_graphics_output_protocol_implementation)
 
 ### GUID
 [Globally Unique Identifier](https://en.wikipedia.org/wiki/Universally_unique_identifier),
@@ -103,7 +105,7 @@ see also UUID
 ### HSM
 [Hardware security module](https://csrc.nist.gov/glossary/term/Hardware_Security_Module_HSM)
 
-** HW-TEE ** Hardware-based [trusted execution environment](Glossary.md#trusted-execution-environment)
+** HW-TEE ** Hardware-based [trusted execution environment](Glossary#trusted-execution-environment)
 
 ## I
 
@@ -111,7 +113,7 @@ see also UUID
 Infrastructure as a Service.
 
 ### ISECL
-[Intel Security Libraries for the Data Center](Glossary.md#intel-security-libraries-for-the-data-center)
+[Intel Security Libraries for the Data Center](Glossary#intel-security-libraries-for-the-data-center)
 
 ### ISV
 [Independent Software Vendor](https://en.wikipedia.org/wiki/Independent_software_vendor)
@@ -121,19 +123,19 @@ Infrastructure as a Service.
 ## K
 
 ### KBC
-[Key broker client](Glossary.md#key-broker-client)
+[Key broker client](Glossary#key-broker-client)
 
 ### KBS
-[Key broker service](Glossary.md#key-broker-service)
+[Key broker service](Glossary#key-broker-service)
 
 ### KEK
-[Key Encryption Key](Glossary.md#key-encryption-key)
+[Key Encryption Key](Glossary#key-encryption-key)
 
 ### KMIP
 [Key Management Interoperability Protocol](https://en.wikipedia.org/wiki/Key_Management_Interoperability_Protocol)
 
 ### KMS
-[Key Management Service](Glossary.md#key-management-service)
+[Key Management Service](Glossary#key-management-service)
 
 ### KPP
 [Key Provider Protocol](https://github.com/containers/ocicrypt/blob/main/docs/keyprovider.md)
@@ -141,7 +143,7 @@ Infrastructure as a Service.
 ## L
 
 ### LEK
-[Layer Encryption Key](Glossary.md#layer-encryption-key)
+[Layer Encryption Key](Glossary#layer-encryption-key)
 
 ### LUKS
 [Linux Unified Key Setup](https://en.wikipedia.org/wiki/Linux_Unified_Key_Setup),
@@ -176,10 +178,10 @@ policy-based control for cloud native environments.
 ## P
 
 ### PCR
-[Platform Configuration Register](Glossary.md#platform-configuration-register)
+[Platform Configuration Register](Glossary#platform-configuration-register)
 
 ### PDH
-[Platform Diffie-Hellman Key](Glossary.md#platform-diffie-hellman-key)
+[Platform Diffie-Hellman Key](Glossary#platform-diffie-hellman-key)
 
 ### PKCS
 [Public Key Cryptography Standards](https://en.wikipedia.org/wiki/PKCS)
@@ -188,10 +190,10 @@ policy-based control for cloud native environments.
 [Public Key Infrastructure](https://en.wikipedia.org/wiki/Public_key_infrastructure)
 
 ### PLBCO
-[Private Layer Block Cipher Options](Glossary.md#private-layer-block-cipher-option)
+[Private Layer Block Cipher Options](Glossary#private-layer-block-cipher-option)
 
 ### PSP
-[Platform Security Processor](Glossary.md#platform-security-processor)
+[Platform Security Processor](Glossary#platform-security-processor)
 
 ## Q
 
@@ -202,7 +204,7 @@ policy-based control for cloud native environments.
 
 ## S
 
-**SECL-DC** [Intel Security Libraries for the Data Center](Glossary.md#intel-security-libraries-for-the-data-center)
+**SECL-DC** [Intel Security Libraries for the Data Center](Glossary#intel-security-libraries-for-the-data-center)
 
 ### SEV
 [AMD's Secure Encrypted Virtualization](https://developer.amd.com/sev).
@@ -234,22 +236,22 @@ or [Small / Medium sized Enterprise](https://en.wikipedia.org/wiki/Small_and_med
 ## T
 
 ### TB
-[Trusted Boot](Glossary.md#trusted-boot)
+[Trusted Boot](Glossary#trusted-boot)
 
 ### TDVF
-[TDX Virtual Firmware](Glossary.md#tdx-virtual-firmware)
+[TDX Virtual Firmware](Glossary#tdx-virtual-firmware)
 
 ### TCB
-[Trusted Computing Base](Glossary.md#trusted-computing-base)
+[Trusted Computing Base](Glossary#trusted-computing-base)
 
 ### TD
-[Trust Domain](Glossary.md#trust-domain)
+[Trust Domain](Glossary#trust-domain)
 
 ### TDE
 [Transparent Data Encryption](https://en.wikipedia.org/wiki/Transparent_data_encryption)
 
 ### TDX
-[Intel Trusted Domain Extensions](Glossary.md#trusted-domain-extensions),
+[Intel Trusted Domain Extensions](Glossary#trusted-domain-extensions),
 see [TDX in the Kata Containers Glossary](https://github.com/kata-containers/kata-containers/wiki/Glossary#tdx).
 
 ### TEE
