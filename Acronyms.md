@@ -64,6 +64,10 @@ Another term for [CC](#cc).
 
 ## D
 
+### DCT
+
+[Docker Content Trust](Glossary#docker-content-trust)
+
 ## E
 
 ### E2E

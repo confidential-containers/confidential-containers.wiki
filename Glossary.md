@@ -110,6 +110,11 @@ possibly with the benefit of hardware acceleration.
 
 ## D
 
+### Docker Content Trust
+
+[Alternative image validation technology](https://docs.docker.com/engine/security/trust)
+to the [Encrypted Container Image](#encrypted-container-image) method.
+
 ## E
 
 ### Enclave
