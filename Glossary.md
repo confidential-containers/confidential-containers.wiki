@@ -441,6 +441,10 @@ SEV-SNP extends SEV-ES to provide integrity protection for memory pages,
 interrupts and more.
 Unlike SEV-ES, SEV-SNP provides an attestation report to the guest at runtime.
 
+### Secure Virtual Machine
+
+A secured [VM](https://github.com/kata-containers/kata-containers/wiki/Glossary#vm).
+
 ### Signing
 
 Adding a digital signature to a file (which may be in binary or ASCII

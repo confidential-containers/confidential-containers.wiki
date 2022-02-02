@@ -247,7 +247,7 @@ or [Small / Medium sized Enterprise](https://en.wikipedia.org/wiki/Small_and_med
 
 ### SVM
 
-Secure [VM](#vm)'s.
+[Secure Virtual Machine](Glossary#secure-virtual-machine).
 
 ## T
 
