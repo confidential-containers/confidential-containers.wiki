@@ -403,7 +403,7 @@ TODO: Add explanation of relevance for CC.
 ### Symmetric encryption
 
 A form of cryptographic encryption which uses the same (symmetric) [key](#symmetric-key) for
-encryption as decryption.
+encryption as decryption. An example is AES.
 
 ### Symmetric key
 
