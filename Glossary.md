@@ -21,6 +21,11 @@
 
 ## A
 
+### Asymmetric encryption
+
+A form of cryptography that uses different keys for encryption and
+decryption. See [Public Key Cryptography](#public-key-cryptography).
+
 ### Attestation
 
 A process allowing to establish the identity or integrity of a computer
@@ -315,9 +320,13 @@ IBM Power 9 feature that enables [SVM](Acronyms#svm)'s.
 
 ### Public Key Cryptographic Standard
 
-### Public Key Infrastructure.
+### Public Key cryptography
 
 See [public key](#public-key) and [private key](#private-key).
+
+### Public Key Infrastructure
+
+TODO: Add explanation.
 
 ### Private key
 
