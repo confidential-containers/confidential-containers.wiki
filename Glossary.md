@@ -127,6 +127,13 @@ A container image based on the [OCI](Acronyms#oci)
 [image specification](#image-specification) but with the addition of
 encrypted layer metadata.
 
+A [symmetric key](#symmetric-key) is generated and the image layer(s)
+encrypted with it. The symmetric key is then [wrapped](#wrapped-key)
+using a [public key](#public-key) of the recipient of the image. The
+encrypted image and the wrapped key can then be uploaded to a public registry, but only the recipient
+will be able to use the image since only they are able to decrypt the
+images encrypted layers with their [private key](#private-key).
+
 ### Extensible Firmware Interface
 
 The [Extensible Firmware Interface](https://en.wikipedia.org/wiki/Unified_Extensible_Firmware_Interface#Intel_EFI)
