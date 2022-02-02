@@ -124,7 +124,7 @@ which evolved into [UEFI](https://en.wikipedia.org/wiki/Unified_Extensible_Firmw
 
 ### Enclave Held Data
 
-A part of the [quote](#quote) being send during [attestation](#attestation)
+A part of the [quote](#quote) being send during [attestation](#attestation).
 
 ## F
 
@@ -218,7 +218,7 @@ A Key Broker Client (KBC) is a module of the
 and a client of a [Key Broker Service](#key-broker-service) (KBS).
  A KBC carries out whatever operations
 are required from a guest to facilitate a measurement and receives
-secrets from a trusted [KBS](#kbs). An _online_ KBC creates a
+secrets from a trusted [KBS](Acronyms#kbs). An _online_ KBC creates a
 persistent secure connection with a KBS that can be used to receive
 secrets for the duration of the guest. An _offline_ KBC does not have
 a persistent secure connection and instead relies on secret material
@@ -240,7 +240,7 @@ decrypt an image.
 
 The [Key Management Interoperability Protocol](https://en.wikipedia.org/wiki/Key_Management_Interoperability_Protocol)
 is an extensible communication protocol to exchange cryptographic keys with a
-[key management server](#key-management-server).
+[key management service](#key-management-service) server.
 
 ### Key Management Service
 
@@ -274,6 +274,10 @@ that data at rest remains inaccessible to the host.
 
 A kind of attack where a "bad actor" (malicious entity) attempts to listen to
 and possibly modify a secure communication between two parties.
+
+### Measurement
+
+TODO: Add explanation.
 
 ## N
 
@@ -316,6 +320,10 @@ that is used to store public metadata about layer encryption.
 ### Platform Security Processor.
 
 ## Q
+
+### Quote
+
+TODO: Add explanation.
 
 ## R
 
@@ -380,7 +388,7 @@ one of Intel's core technology for [confidential computing](#confidential-comput
 ### Trusted Execution Environment
 
 A [Trusted Execution Environment](https://en.wikipedia.org/wiki/Trusted_execution_environment) (TEE)
-such as can be setup using a [TPM](#trusted-platform-module), [SGX](#sgx), [TDX](#tdx) or [SEV](#sev).
+such as can be setup using a [TPM](#trusted-platform-module), [SGX](Glossary#sgx), [TDX](Glossary#tdx) or [SEV](Glossary#sev).
 
 ### Transport Layer Security
 
