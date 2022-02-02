@@ -55,6 +55,10 @@
 ### CNS
 [Cloud Native Security](https://kubernetes.io/docs/concepts/security/overview)
 
+### COCO
+
+Another term for [CC](#cc).
+
 ### CSP
 [Cloud Service Provider](https://www.redhat.com/en/topics/cloud-computing/what-are-cloud-providers) or [Cryptographic Service Provider](https://www.easytechjunkie.com/what-is-a-cryptographic-service-provider.htm)
 
