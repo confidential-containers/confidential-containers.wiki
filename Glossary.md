@@ -75,6 +75,14 @@ that allows the recipient to check the integrity of both the encrypted and unenc
 
 ## C
 
+### CIA triad
+
+The three desirable features of a secure system:
+
+- Confidentiality
+- Integrity
+- Availability
+
 ### CIR
 
 [Container Image Registry](Glossary#container-image-registry).
@@ -170,6 +178,15 @@ recipient of the image will be able to decrypt it since the encrypted
 layers of the image were created using the recipients
 [public key](#public-key) and only the recipient has the corresponding
 [private key](#private-key).
+
+### DIE triad
+
+An extension to the [CIA triad](#cia-triad) that adds the following
+properties:
+
+- Distributed
+- Immutable
+- Ephemeral 
 
 ### Distribution
 
