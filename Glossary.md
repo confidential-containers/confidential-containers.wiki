@@ -128,6 +128,10 @@ Once created, this will either live in a [registry](#registry) along
 with the [Encrypted Container Image](#encrypted-container-image), or
 in a [`sigstore`](#sigstore).
 
+### Control Plane
+
+The part of the system that starts and stops the [data plane](#data-plane).
+
 ### Cloud Native Computing Foundation
 
 The [Cloud Native Computing Foundation](https://www.cncf.io) (CNCF) serves as
@@ -164,6 +168,12 @@ A Cryptographic Service Provider provides encryption and decryption services,
 possibly with the benefit of hardware acceleration.
 
 ## D
+
+### Data Plane
+
+The part of the system that processes data.
+
+See [Control plane](#control-plane).
 
 ### Decryption
 
