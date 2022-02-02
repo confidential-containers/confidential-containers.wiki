@@ -183,6 +183,10 @@ policy-based control for cloud native environments.
 ### PDH
 [Platform Diffie-Hellman Key](Glossary#platform-diffie-hellman-key)
 
+### PEF
+
+[Protected Execution Facility](Glossary#protected-execution-facility)
+
 ### PKCS
 [Public Key Cryptography Standards](https://en.wikipedia.org/wiki/PKCS)
 
@@ -238,17 +242,25 @@ or [Small / Medium sized Enterprise](https://en.wikipedia.org/wiki/Small_and_med
 ### TB
 [Trusted Boot](Glossary#trusted-boot)
 
-### TDVF
-[TDX Virtual Firmware](Glossary#tdx-virtual-firmware)
-
 ### TCB
 [Trusted Computing Base](Glossary#trusted-computing-base)
+
+### TCM
+
+[Target Core Mailbox](Glossary#target-core-mailbox)
+
+### TCMU
+
+[Target Core Mailbox in Userspace](Glossary#target-core-mailbox-in-userspace)
 
 ### TD
 [Trust Domain](Glossary#trust-domain)
 
 ### TDE
 [Transparent Data Encryption](https://en.wikipedia.org/wiki/Transparent_data_encryption)
+
+### TDVF
+[TDX Virtual Firmware](Glossary#tdx-virtual-firmware)
 
 ### TDX
 [Intel Trusted Domain Extensions](Glossary#trusted-domain-extensions),
@@ -276,6 +288,10 @@ authenticity of a system to be attested.
 ### UEFI
 [Unified Extensible Firmware Interface](https://en.wikipedia.org/wiki/Unified_Extensible_Firmware_Interface),
 a standardized version of EFI.
+
+### UIO
+
+[Userspace I/O](Glossary#userspace-io)
 
 ### UUID
 [Universally Unique Identifier](https://en.wikipedia.org/wiki/Universally_unique_identifier),

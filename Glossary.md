@@ -233,7 +233,7 @@ Proxy](#guest-owner-proxy).
 
 ### Key Encryption Key
 
-The public key used to encrypt the symmetric key which is used to encrypt and
+The public key used to encrypt the [symmetric key](#symmetric-key) which is used to encrypt and
 decrypt an image.
 
 ### Key Management Interoperability Protocol
@@ -303,9 +303,27 @@ control for cloud native environments.
 
 ### Platform Diffie-Hellman Key
 
+### Protected Execution Facility
+
+IBM Power 9 feature that enables [SVM](Acronyms#svm)'s.
+
 ### Public Key Cryptographic Standard
 
 ### Public Key Infrastructure.
+
+See [public key](#public-key) and [private key](#private-key).
+
+### Private key
+
+The secret half of an public key cryptography asymmetric key pair that
+must **never** be shared with other parties. Used for [signing](#signing).
+
+### Public key
+
+The non-private half of an public key cryptography asymmetric key
+pair that can be shared publicly to any number of parties. Used for
+checking a file signed with a [private key](#private-key) and
+encrypting files to send to the owner of the private key.
 
 ### Private Layer Block Cipher Options
 
@@ -351,6 +369,18 @@ SEV-SNP extends SEV-ES to provide integrity protection for memory pages,
 interrupts and more.
 Unlike SEV-ES, SEV-SNP provides an attestation report to the guest at runtime.
 
+### Signing
+
+Adding a digital signature to a file (which may be in binary or ASCII
+armored format). The signature is a hash of the original data that is
+then encrypted using the [private key](#private-key).
+
+This is useful since if it is possible to decrypt the signature with a
+copy of the [public key](#public-key), this proves the unencrypted
+file must have been encrypted with the private key, which proves the
+unencrypted version of the file must have originated from the holder
+of the private key.
+
 ### Software Guard Extensions
 
 [Intel Software Guard Extensions](https://www.intel.com/content/www/us/en/developer/tools/software-guard-extensions/overview.html) (SGX),
@@ -364,7 +394,24 @@ A secure hash algorithm (SHA) is a family of cryptographically-secure hash funct
 
 TODO: Add explanation of relevance for CC.
 
+### Symmetric key
+
+A cryptographic key that is used for both encryption and decryption.
+Note the difference between this key and a [public key](#public-key)
+or [private key](#private-key): if you possess the symmetric key, you
+have "full control" over encryption and decryption.
+
 ## T
+
+### Target Core Mailbox
+
+A Linux kernel `iSCSI` target (server):
+
+- https://docs.kernel.org/target/tcmu-design.html
+
+### Target Core Mailbox in Userspace
+
+[TCM](Acronyms#tcm) in Userspace. A UIO `iSCSI` target (server).
 
 ### Trusted Boot
 
@@ -408,6 +455,12 @@ system to be attested.
 
 ## U
 
+### Userspace I/O
+
+Linux kernel feature that allows device drivers to be run outside the kernel:
+
+- https://docs.kernel.org/driver-api/uio-howto.html
+
 ### Unified Extensible Firmware Interface
 
 [Unified Extensible Firmware Interface](https://en.wikipedia.org/wiki/Unified_Extensible_Firmware_Interface)
@@ -424,6 +477,10 @@ TODO: Add explanation of relevance for CC.
 TODO: Add explanation of relevance for CC.
 
 ## W
+
+### Wrapped key
+
+A cryptographic key that has been encrypted using another [private key](#private-key).
 
 ## X
 
