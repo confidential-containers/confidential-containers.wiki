@@ -298,6 +298,9 @@ Another term for [Key broker service](#key-broker-service).
 
 ### Homomorphic Encryption
 
+A type of [encryption](#encryption) that allows operations to be
+performed on the encrypted data without decrypting it first.
+
 TODO: Add explanation of relevance for CC.
 
 ### Host Key Document
