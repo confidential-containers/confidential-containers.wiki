@@ -96,6 +96,12 @@ of confidential computing through open collaboration.
 In [Intel TDX Virtual Firmware](#tdx-virtual-firmware), a configuration volume
 measured at runtime, to include all the provisioned data.
 
+### Container Image Registry
+
+A searchable collection of container images such as
+https://hub.docker.com and https://quay.io. May be local or
+accessible remotely.
+
 ### Container Signature
 
 Another name for the [Container Image Signature File](#container-image-signature-file).
@@ -457,9 +463,7 @@ TODO: Add explanation.
 
 ### Registry
 
-A searchable collection of container images such as
-https://hub.docker.com and https://quay.io. May be local or
-accessible remotely.
+See [Container Image Registry](#container-image-registry).
 
 ### Remote attestation procedures
 
