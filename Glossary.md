@@ -496,7 +496,7 @@ encrypting files to send to the owner of the private key.
 ### Private Layer Block Cipher Options
 
 A JSON object defined in the [encrypted image format](https://github.com/opencontainers/image-spec/pull/775/files)
-that is used to convey private about layer encryption.
+that is used to convey private metadata about layer encryption.
 
 ### Public Layer Block Cipher Options
 
