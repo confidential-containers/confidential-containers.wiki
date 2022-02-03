@@ -52,12 +52,18 @@ out secret provisioning in conjunction with a trusted
 
 - [Encryption](#encryption)
 
-  Obtains the [Key Encryption Key](#key-encryption-key) from the KBS.
+  A `GetResource` gRPC call to the agent results in it requesting
+  one of the following resources:
+
+  - Public keyring (the [Key Encryption Key](#key-encryption-key)) from the [KBS](Acronyms#kbs).
+  - [Policy File](#policy-file).
+  - [`sigstore`](#sigstore).
+  - Configuration file.
 
 - [Decryption](#decryption)
 
-  Requests that the KBS decrypt the encrypted payload stored in the
-  image layer annotation.
+  A `KeyProvider` gRPC call make the agent request the KBS to decrypt the
+  encrypted payload stored in the image layer annotation.
 
 See [Encrypted Container Image](#encrypted-container-image).
 
