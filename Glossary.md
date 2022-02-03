@@ -412,8 +412,7 @@ defines how a [Wrapped key](#wrapped-key) is created.
 
 In the encrypted [image specification](#image-specification), the Layer
 Encryption Key is an encryption key specific to each individual layer in the
-image.
-
+[Encrypted Container Image](#encrypted-container-image).
 
 ### Linux Unified Key Setup
 
@@ -496,12 +495,12 @@ encrypting files to send to the owner of the private key.
 ### Private Layer Block Cipher Options
 
 A JSON object defined in the [encrypted image format](https://github.com/opencontainers/image-spec/pull/775/files)
-that is used to convey private metadata about layer encryption.
+that is used to convey private metadata about [layer encryption](#layer-encryption-key).
 
 ### Public Layer Block Cipher Options
 
 A JSON object defined in the [encrypted image format](https://github.com/opencontainers/image-spec/pull/775/files)
-that is used to store public metadata about layer encryption.
+that is used to store public metadata about [layer encryption](#layer-encryption-key).
 
 ### Platform Security Processor.
 
