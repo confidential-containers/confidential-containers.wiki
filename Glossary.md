@@ -528,8 +528,8 @@ Another name for the
 
 ### `Sigstore`
 
-A signature store. This may be a container [registry](#registry) or a
-separate storage facility (even a local directory).
+A [signature store](https://github.com/containers/image/blob/main/docs/containers-registries.d.5.md).
+This may be a container [registry](#registry) or a separate storage facility (even a local directory).
 
 ### Secure Encrypted Virtualization
 
