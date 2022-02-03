@@ -420,7 +420,7 @@ defines the following APIs:
 
   Used to [wrap a key](#wrapped-key) as part of the [encryption](#encryption) process.
 
-- `UnWrapKey`:
+- `UnWrapKey`
 
   Unwraps a [wrapped key](#wrapped-key) as part of the [decryption](#decryption) process.
 
