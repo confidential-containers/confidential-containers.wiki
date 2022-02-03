@@ -251,12 +251,14 @@ A container image based on the [OCI](Acronyms#oci)
 [image specification](#image-specification) but with the addition of
 encrypted layer metadata.
 
-> **Note:**
+> **Notes:**
 >
-> In the context of [Confidential Containers](#confidential-containers),
-> the image only exists in the context of the [enclave](#enclave) /
-> [Container](https://github.com/kata-containers/kata-containers/wiki/Glossary#container):
-> it is not accessible from the host environment.
+> - In the context of [Confidential Containers](#confidential-containers),
+>   the image only exists in the context of the [enclave](#enclave) /
+>   [Container](https://github.com/kata-containers/kata-containers/wiki/Glossary#container):
+>   it is not accessible from the host environment.
+> - An "encrypted image" has to contain at least one encrypted layer,
+>   but may also contain any number of _unencrypted_ layers.
 
 See [Encryption](#encryption) and [Decryption](#decryption).
 
