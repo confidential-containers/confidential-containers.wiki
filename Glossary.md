@@ -404,7 +404,21 @@ An application that implements the
 ### Key Provider Protocol
 
 The [Key Provider Protocol](https://github.com/containers/ocicrypt/blob/main/docs/keyprovider.md)
-defines how a [Wrapped key](#wrapped-key) is created.
+provides a protocol for handling [Wrapped keys](#wrapped-key). It
+defines the following APIs:
+
+- `WrapKey`
+
+  Used to [wrap a key](#wrapped-key) as part of the [encryption](#encryption) process.
+
+- `UnWrapKey`:
+
+  Unwraps a [wrapped key](#wrapped-key) as part of the [decryption](#decryption) process.
+
+### Key Provider Service
+
+An application, such as the [Attestation Agent](#attestation-agent),
+that implements the [Key Provider Protocol](#key-provider-protocol) API.
 
 ## L
 
