@@ -270,23 +270,27 @@ Generally refers to encoding one or more layers in an
 Steps:
 
 - A [symmetric key](#symmetric-key) is generated.
+
 - The symmetric key is used to encrypt the relevant image layer(s)
   to create an [Encrypted Container Image](#encrypted-container-image).
+
+  This is handled by the 
+  [Kata Containers agent](https://github.com/kata-containers/kata-containers/wiki/Glossary.md#agent)
+  calling the [Attestation Agent](#attestation-agent)'s
+  [`WrapKey`](#wrapkey) API for each layer in the image.
+
+  The Attestation Agent communicates the request to the [KBS](Acronyms#kbs) which encrypts the
+  [PLBCO](Acronyms#plbco) using the [KEK](Acronyms#kek).
+
 - The symmetric key is then [wrapped](#wrapped-key)
-  using a [public key](#public-key) owned by the intended recipient of the image.
+  using KEK, which is owned by the intended recipient of the image.
+
 - The wrapped key is added to the container image manifest
-  as a container image layer annotation.
+
+  The key becomes part of the encrypted PLBCO.
 
 The encrypted image and the wrapped key can then be uploaded to a public
 registry ([distribution](#distribution)).
-
-To perform the decryption, the
-[Kata Containers agent](https://github.com/kata-containers/kata-containers/wiki/Glossary.md#agent)
-calls the [Attestation Agent](#attestation-agent)'s
-[`WrapKey`](#wrapkey) API for each layer in the image. The Attestation
-Agent communicates with the [KBS](Acronyms#kbs) which encrypts the
-[PLBCO](Acronyms#plbco) using the [KEK](Acronyms#kek). This results in the encrypted PLBCO being stored
-in the image layer's annotation metadata.
 
 ### Extensible Firmware Interface
 
@@ -553,6 +557,7 @@ encrypting files to send to the owner of the private key.
 
 A JSON object defined in the [encrypted image format](https://github.com/opencontainers/image-spec/pull/775/files)
 that is used to convey private metadata about [layer encryption](#layer-encryption-key).
+It is part of a container image's layer annotation.
 
 ### Public Layer Block Cipher Options
 
@@ -650,6 +655,10 @@ A cryptographic key that is used for both encryption and decryption.
 Note the difference between this key and a [public key](#public-key)
 or [private key](#private-key): if you possess the symmetric key, you
 have "full control" over encryption and decryption.
+
+In the context of Confidential Containers, this key is used to
+[encrypt](#encryption) and [decrypt](#decryption) an
+[image](#encrypted-container-image).
 
 ## T
 
