@@ -116,7 +116,8 @@ accessible remotely.
 
 ### Container Image Signature File
 
-The result of the [signing](#signing) process.
+The result of the [signing](#signing) process used to sign the
+[Encrypted Container Image](#encrypted-container-image).
 
 Contains two artefacts:
 
