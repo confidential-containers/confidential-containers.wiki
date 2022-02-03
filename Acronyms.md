@@ -23,37 +23,44 @@
 
 ### AA
 
-
-[Attestation agent](Glossary#attestation-agent)
+[Attestation agent](Glossary#attestation-agent).
 
 ### AE
-[Authenticated Encryption](https://en.wikipedia.org/wiki/Authenticated_encryption)
+
+[Authenticated Encryption](https://en.wikipedia.org/wiki/Authenticated_encryption).
 
 ### AEAD
-[Authenticated encryption with associated data](https://en.wikipedia.org/wiki/Authenticated_encryption)
+
+[Authenticated encryption with associated data](https://en.wikipedia.org/wiki/Authenticated_encryption).
 
 ## B
 
 ## C
 
 ### CA
-[Certificate Authority](https://en.wikipedia.org/wiki/Certificate_authority)
+
+[Certificate Authority](https://en.wikipedia.org/wiki/Certificate_authority).
 
 ### CC
+
 [Confidential Computing](https://github.com/confidential-containers) or
-[Confidential Containers](https://github.com/confidential-containers)
+[Confidential Containers](https://github.com/confidential-containers).
 
 ### CCC
-[Confidential Computing Consortium](https://confidentialcomputing.io)
+
+[Confidential Computing Consortium](https://confidentialcomputing.io).
 
 ### CFV
-[Configuration Firmware Volume](Glossary#cfv)
+
+[Configuration Firmware Volume](Glossary#cfv).
 
 ### CNCF
-[Cloud Native Computing Foundation](https://www.cncf.io)
+
+[Cloud Native Computing Foundation](https://www.cncf.io).
 
 ### CNS
-[Cloud Native Security](https://kubernetes.io/docs/concepts/security/overview)
+
+[Cloud Native Security](https://kubernetes.io/docs/concepts/security/overview).
 
 ### COCO
 
@@ -64,100 +71,127 @@ Another term for [CC](#cc).
 [Container Storage Interface](Glossary#container-storage-interface).
 
 ### CSP
-[Cloud Service Provider](https://www.redhat.com/en/topics/cloud-computing/what-are-cloud-providers) or [Cryptographic Service Provider](https://www.easytechjunkie.com/what-is-a-cryptographic-service-provider.htm)
+
+[Cloud Service Provider](https://www.redhat.com/en/topics/cloud-computing/what-are-cloud-providers) or [Cryptographic Service Provider](https://www.easytechjunkie.com/what-is-a-cryptographic-service-provider.htm).
 
 ## D
 
 ### DCT
 
-[Docker Content Trust](Glossary#docker-content-trust)
+[Docker Content Trust](Glossary#docker-content-trust).
 
 ## E
 
 ### E2E
-[End to end](https://en.wikipedia.org/wiki/End-to-end)
+
+[End to end](https://en.wikipedia.org/wiki/End-to-end).
 
 ### EAA
-[Enclave Attestation Architecture](Glossary#enclave-attestation-architecture)
+
+[Enclave Attestation Architecture](Glossary#enclave-attestation-architecture).
 
 ### EFI
-[Extensible Firmware Interface](https://en.wikipedia.org/wiki/Unified_Extensible_Firmware_Interface)
+
+[Extensible Firmware Interface](https://en.wikipedia.org/wiki/Unified_Extensible_Firmware_Interface).
 
 ### EHD
-[Enclave Held Data](Glossary#enclave-held-data)
+
+[Enclave Held Data](Glossary#enclave-held-data).
 
 ## F
 
 ### FV
-Firmware Volume, See [Configuration Firmware Volume](Glossary#configuration-firmware-volume)
+
+Firmware Volume, See [Configuration Firmware Volume](Glossary#configuration-firmware-volume).
 
 ### FW
-Firmware
+
+Firmware.
 
 ## G
 
 ### GCM
-[Galois/Counter Mode](https://en.wikipedia.org/wiki/Galois/Counter_Mode)
+
+[Galois/Counter Mode](https://en.wikipedia.org/wiki/Galois/Counter_Mode).
 
 ### GOP
-[Guest owner proxy](Glossary#guest-owner-proxy), another term for [Key Broker Service](Glossary#key-broker-service). In the context of EFI firmware, refers to [Graphics output protocol](https://edk2-docs.gitbook.io/edk-ii-uefi-driver-writer-s-guide/23_graphics_driver_design_guidelines/232_graphics_output_protocol_implementation)
+
+[Guest owner proxy](Glossary#guest-owner-proxy), another term for [Key Broker Service](Glossary#key-broker-service). In the context of EFI firmware, refers to [Graphics output protocol](https://edk2-docs.gitbook.io/edk-ii-uefi-driver-writer-s-guide/23_graphics_driver_design_guidelines/232_graphics_output_protocol_implementation).
 
 ### GUID
-[Globally Unique Identifier](https://en.wikipedia.org/wiki/Universally_unique_identifier),
-see also UUID
+
+[Globally Unique Identifier](https://en.wikipedia.org/wiki/Universally_unique_identifier).
+
+See also [UUID](#uuid).
 
 ## H
 
 ### HE
-[Homomorphic encryption](https://en.wikipedia.org/wiki/Homomorphic_encryption)
+
+[Homomorphic encryption](https://en.wikipedia.org/wiki/Homomorphic_encryption).
 
 ### HKD
+
 [Host key document](https://www.ibm.com/docs/linuxonibm/com.ibm.linux.z.lxse/lxse_t_verify.html), IBM-specific host certificate.
 
 ### HSM
-[Hardware security module](https://csrc.nist.gov/glossary/term/Hardware_Security_Module_HSM)
 
-** HW-TEE ** Hardware-based [trusted execution environment](Glossary#trusted-execution-environment)
+[Hardware security module](https://csrc.nist.gov/glossary/term/Hardware_Security_Module_HSM).
+
+### HW-TEE
+
+Hardware-based [trusted execution environment](Glossary#trusted-execution-environment).
 
 ## I
 
 ### IAAS
+
 Infrastructure as a Service.
 
 ### ISECL
-[Intel Security Libraries for the Data Center](Glossary#intel-security-libraries-for-the-data-center)
+
+[Intel Security Libraries for the Data Center](Glossary#intel-security-libraries-for-the-data-center).
 
 ### ISV
-[Independent Software Vendor](https://en.wikipedia.org/wiki/Independent_software_vendor)
+
+[Independent Software Vendor](https://en.wikipedia.org/wiki/Independent_software_vendor).
 
 ## J
 
 ## K
 
 ### KBC
-[Key broker client](Glossary#key-broker-client)
+
+[Key broker client](Glossary#key-broker-client).
 
 ### KBS
-[Key broker service](Glossary#key-broker-service)
+
+[Key broker service](Glossary#key-broker-service).
 
 ### KEK
-[Key Encryption Key](Glossary#key-encryption-key)
+
+[Key Encryption Key](Glossary#key-encryption-key).
 
 ### KMIP
-[Key Management Interoperability Protocol](https://en.wikipedia.org/wiki/Key_Management_Interoperability_Protocol)
+
+[Key Management Interoperability Protocol](https://en.wikipedia.org/wiki/Key_Management_Interoperability_Protocol).
 
 ### KMS
-[Key Management Service](Glossary#key-management-service)
+
+[Key Management Service](Glossary#key-management-service).
 
 ### KPP
-[Key Provider Protocol](https://github.com/containers/ocicrypt/blob/main/docs/keyprovider.md)
+
+[Key Provider Protocol](https://github.com/containers/ocicrypt/blob/main/docs/keyprovider.md).
 
 ## L
 
 ### LEK
-[Layer Encryption Key](Glossary#layer-encryption-key)
+
+[Layer Encryption Key](Glossary#layer-encryption-key).
 
 ### LUKS
+
 [Linux Unified Key Setup](https://en.wikipedia.org/wiki/Linux_Unified_Key_Setup),
 Linux disk encryption specification used by `dm-crypt` and `cryptsetup`.
 
@@ -168,6 +202,7 @@ Linux disk encryption specification used by `dm-crypt` and `cryptsetup`.
 Alternate form for [MITM](#mitm).
 
 ### MITM
+
 [Man in the middle](https://en.wikipedia.org/wiki/Man-in-the-middle_attack) or,
 more infrequently, [Meet in the middle](https://en.wikipedia.org/wiki/Meet-in-the-middle_attack),
 two forms of attack.
@@ -177,77 +212,99 @@ two forms of attack.
 ## O
 
 ### OEM
-[Original Equipment Manufacturer](https://en.wikipedia.org/wiki/Original_equipment_manufacturer)
+
+[Original Equipment Manufacturer](https://en.wikipedia.org/wiki/Original_equipment_manufacturer).
 
 ### OPA
+
 [Open Policy Agent](https://www.openpolicyagent.org),
 policy-based control for cloud native environments.
 
 ### OVMF
+
 [Open VM Firmware](https://wiki.ubuntu.com/UEFI/OVMF),
 [UEFI](#uefi) firmware used by hypervisors.
 
 ## P
 
 ### PCR
-[Platform Configuration Register](Glossary#platform-configuration-register)
+
+[Platform Configuration Register](Glossary#platform-configuration-register).
 
 ### PDH
-[Platform Diffie-Hellman Key](Glossary#platform-diffie-hellman-key)
+
+[Platform Diffie-Hellman Key](Glossary#platform-diffie-hellman-key).
 
 ### PEF
 
-[Protected Execution Facility](Glossary#protected-execution-facility)
+[Protected Execution Facility](Glossary#protected-execution-facility).
 
 ### PKCS
-[Public Key Cryptography Standards](https://en.wikipedia.org/wiki/PKCS)
+
+[Public Key Cryptography Standards](https://en.wikipedia.org/wiki/PKCS).
 
 ### PKI
-[Public Key Infrastructure](https://en.wikipedia.org/wiki/Public_key_infrastructure)
+
+[Public Key Infrastructure](https://en.wikipedia.org/wiki/Public_key_infrastructure).
 
 ### PLBCO
-[Private Layer Block Cipher Options](Glossary#private-layer-block-cipher-option)
+
+[Private Layer Block Cipher Options](Glossary#private-layer-block-cipher-option).
 
 ### PSP
-[Platform Security Processor](Glossary#platform-security-processor)
+
+[Platform Security Processor](Glossary#platform-security-processor).
 
 ## Q
 
 ## R
 
 ### RATS
+
 [Remote Attestation Procedures](https://datatracker.ietf.org/doc/html/draft-ietf-rats-architecture-12.txt).
 
 ## S
 
-**SECL-DC** [Intel Security Libraries for the Data Center](Glossary#intel-security-libraries-for-the-data-center)
+### SECL-DC
+
+[Intel Security Libraries for the Data Center](Glossary#intel-security-libraries-for-the-data-center).
 
 ### SEV
+
 [AMD's Secure Encrypted Virtualization](https://developer.amd.com/sev).
 Provides memory encryption, using one key per virtual machine to isolate guests
 and the hypervisor from one another.
 
-**SEV-ES** [AMD's Secure Encrypted Virtualization-Encrypted State](https://www.amd.com/system/files/TechDocs/Protecting%20VM%20Register%20State%20with%20SEV-ES.pdf)
+### SEV-ES
+
+[AMD's Secure Encrypted Virtualization-Encrypted State](https://www.amd.com/system/files/TechDocs/Protecting%20VM%20Register%20State%20with%20SEV-ES.pdf)
 Adds CPU state integrity protection to SEV by encrypting all CPU register
 contents in the hypervisor-accessible state.
 
-**SEV-SNP** [AMD's Secure Encrypted Virtualization Secure Nested Paging](https://www.amd.com/system/files/TechDocs/SEV-SNP-strengthening-vm-isolation-with-integrity-protection-and-more.pdf).
-SEV-SNP extends SEV-ES to provide integrity protection for memory pages,
+## SEV-SNP
+
+[AMD's Secure Encrypted Virtualization Secure Nested Paging](https://www.amd.com/system/files/TechDocs/SEV-SNP-strengthening-vm-isolation-with-integrity-protection-and-more.pdf).
+SEV-SNP extends [SEV-ES](#sev-es) to provide integrity protection for memory pages,
 interrupts and more.
+
 Unlike SEV-ES, SEV-SNP provides an attestation report to the guest at runtime.
 
 ### SGX
-[Intel Software Guard Extensions](https://www.intel.com/content/www/us/en/developer/tools/software-guard-extensions/overview.html), see also
-[SGX in the Kata Containers Glossary](https://github.com/kata-containers/kata-containers/wiki/Glossary#sgx).
+
+[Intel Software Guard Extensions](https://www.intel.com/content/www/us/en/developer/tools/software-guard-extensions/overview.html).
+
+See also [SGX in the Kata Containers Glossary](https://github.com/kata-containers/kata-containers/wiki/Glossary#sgx).
 
 ### SHA
+
 [Secure Hash Algorithm](https://en.wikipedia.org/wiki/Secure_Hash_Algorithms),
 a family of cryptographically secure hash functions.
 
 ### SME
+
 [AMD's Secure Memory Encryption](https://developer.amd.com/wordpress/media/2013/12/AMD_Memory_Encryption_Whitepaper_v7-Public.pdf).
 Traditionally, this can also refer to [Subject Matter Expert](https://en.wikipedia.org/wiki/Subject-matter_expert)
-or [Small / Medium sized Enterprise](https://en.wikipedia.org/wiki/Small_and_medium-sized_enterprises)
+or [Small / Medium sized Enterprise](https://en.wikipedia.org/wiki/Small_and_medium-sized_enterprises).
 
 ### SVM
 
@@ -256,45 +313,54 @@ or [Small / Medium sized Enterprise](https://en.wikipedia.org/wiki/Small_and_med
 ## T
 
 ### TB
-[Trusted Boot](Glossary#trusted-boot)
+
+[Trusted Boot](Glossary#trusted-boot).
 
 ### TCB
-[Trusted Computing Base](Glossary#trusted-computing-base)
+
+[Trusted Computing Base](Glossary#trusted-computing-base).
 
 ### TCM
 
-[Target Core Mailbox](Glossary#target-core-mailbox)
+[Target Core Mailbox](Glossary#target-core-mailbox).
 
 ### TCMU
 
-[Target Core Mailbox in Userspace](Glossary#target-core-mailbox-in-userspace)
+[Target Core Mailbox in Userspace](Glossary#target-core-mailbox-in-userspace).
 
 ### TD
-[Trust Domain](Glossary#trust-domain)
+
+[Trust Domain](Glossary#trust-domain).
 
 ### TDE
-[Transparent Data Encryption](https://en.wikipedia.org/wiki/Transparent_data_encryption)
+
+[Transparent Data Encryption](https://en.wikipedia.org/wiki/Transparent_data_encryption).
 
 ### TDVF
-[TDX Virtual Firmware](Glossary#tdx-virtual-firmware)
+
+[TDX Virtual Firmware](Glossary#tdx-virtual-firmware).
 
 ### TDX
 
 [Intel Trusted Domain Extensions](Glossary#trusted-domain-extensions).
 
 ### TEE
+
 [Trusted Execution Environment](https://en.wikipedia.org/wiki/Trusted_execution_environment),
 such as can be provided by a [TPM](#tpm), [SGX](#sgx), [TDX](#tdx) or [SEV](#sev).
 
 ### TLS
-[Transport Layer Security](https://en.wikipedia.org/wiki/Transport_Layer_Security)
+
+[Transport Layer Security](https://en.wikipedia.org/wiki/Transport_Layer_Security).
 
 ### TPM
+
 [Trusted platform module](https://en.wikipedia.org/wiki/Trusted_Platform_Module),
 a dedicated micro controller used to store secrets such as cryptographic keys,
 a secure cryptographic processor.
 
 ### TXT
+
 [Intel Trusted Execution Technology](https://en.wikipedia.org/wiki/Trusted_Execution_Technology),
 a set of hardware extensions to Intel processors and chipsets that allow the
 authenticity of a system to be attested.
@@ -302,21 +368,25 @@ authenticity of a system to be attested.
 ## U
 
 ### UEFI
+
 [Unified Extensible Firmware Interface](https://en.wikipedia.org/wiki/Unified_Extensible_Firmware_Interface),
 a standardized version of EFI.
 
 ### UIO
 
-[Userspace I/O](Glossary#userspace-io)
+[Userspace I/O](Glossary#userspace-io).
 
 ### UUID
-[Universally Unique Identifier](https://en.wikipedia.org/wiki/Universally_unique_identifier),
-see also GUID.
+
+[Universally Unique Identifier](https://en.wikipedia.org/wiki/Universally_unique_identifier).
+
+See also [GUID](#guid).
 
 ## V
 
 ### VPC
-[Virtual Private Cloud](https://en.wikipedia.org/wiki/Virtual_private_cloud)
+
+[Virtual Private Cloud](https://en.wikipedia.org/wiki/Virtual_private_cloud).
 
 ## W
 
@@ -326,7 +396,9 @@ see also GUID.
 
 ## Z
 
-**`zstd`** A [standard compression algorithm](https://en.wikipedia.org/wiki/Zstandard).
+### `zstd`
+
+A [standard compression algorithm](https://en.wikipedia.org/wiki/Zstandard).
 
 ---
 
