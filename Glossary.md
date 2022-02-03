@@ -378,6 +378,15 @@ and conditionally provides secrets to a [Key Broker Client](#key-broker-client).
 Note that this can also be called "Key Broker Server" or [Guest Owner
 Proxy](#guest-owner-proxy).
 
+### Key Broker Service protocol
+
+The protocol used by the [Key Broker Service](#key-broker-service) and
+[Key Broker Client](#key-broker-client) to communicate. Examples are:
+
+- [EAA](Acronyms#eaa)
+- [GOP](Acronyms#gop)
+- [ISECL](Acronyms#isecl)
+
 ### Key Encryption Key
 
 The [KEK](Acronyms#kek) is the public key used to encrypt the
