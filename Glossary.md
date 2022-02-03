@@ -411,7 +411,8 @@ The protocol used by the [Key Broker Service](#key-broker-service) and
 ### Key Encryption Key
 
 The [KEK](Acronyms#kek) is the public key used to encrypt the
-[symmetric key](#symmetric-key) which is used to encrypt and decrypt an image.
+[symmetric key](#symmetric-key) which is used to
+[encrypt](#encryption) and [decrypt](#decryption) an image.
 
 See [Encrypted Container Image](#encrypted-container-image).
 
