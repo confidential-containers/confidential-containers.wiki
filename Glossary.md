@@ -267,12 +267,17 @@ See [Encryption](#encryption) and [Decryption](#decryption).
 Generally refers to encoding one or more layers in an
 [Encrypted Container Image](#encrypted-container-image).
 
-A [symmetric key](#symmetric-key) is generated and the image layer(s)
-encrypted with it to form an
-[Encrypted Container Image](#encrypted-container-image).
-The symmetric key is then [wrapped](#wrapped-key)
-using a [public key](#public-key) of the recipient of the image. The
-encrypted image and the wrapped key can then be uploaded to a public
+Steps:
+
+- A [symmetric key](#symmetric-key) is generated.
+- The symmetric key is used to encrypt the relevant image layer(s)
+  to create an [Encrypted Container Image](#encrypted-container-image).
+- The symmetric key is then [wrapped](#wrapped-key)
+  using a [public key](#public-key) owned by the intended recipient of the image.
+- The wrapped key is added to the container image manifest
+  as a container image layer annotation.
+
+The encrypted image and the wrapped key can then be uploaded to a public
 registry ([distribution](#distribution)).
 
 To perform the decryption, the
