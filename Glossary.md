@@ -198,13 +198,15 @@ layers of the image were created using the recipients
 
 To perform the decryption, the
 [Kata Containers agent](https://github.com/kata-containers/kata-containers/wiki/Glossary.md#agent)
-calls the [Attestation Agent](#attestation-agent)'s [`UnwrapKey`](#unwrapkey) API, specifying the following details:
+calls the [Attestation Agent](#attestation-agent)'s [`UnwrapKey`](#unwrapkey) API for each layer in the image,
+specifying the following details:
 
 - [Key Broker Client](#key-broker-client) name
 - [Key Broker Server](#key-broker-service) URI
-- Image layer annotation details
+- The Image layer annotation details.
 
-The Attestation Agent then returns the decrypted
+The Attestation Agent then communicates these details to the
+[KBS](Acronyms#kbs) and returns the decrypted
 [PLBCO](Acronyms#plbco), including the [LEK](Acronyms#lek).
 
 ### DIE triad
@@ -270,6 +272,14 @@ The symmetric key is then [wrapped](#wrapped-key)
 using a [public key](#public-key) of the recipient of the image. The
 encrypted image and the wrapped key can then be uploaded to a public
 registry ([distribution](#distribution)).
+
+To perform the decryption, the
+[Kata Containers agent](https://github.com/kata-containers/kata-containers/wiki/Glossary.md#agent)
+calls the [Attestation Agent](#attestation-agent)'s
+[`WrapKey`](#wrapkey) API for each layer in the image. The Attestation
+Agent communicates with the [KBS](Acronyms#kbs) which encrypts the
+[PLBCO](Acronyms#plbco) using the [KEK](Acronyms#kek). This results in the encrypted PLBCO being stored
+in the image layer's annotation metadata.
 
 ### Extensible Firmware Interface
 
