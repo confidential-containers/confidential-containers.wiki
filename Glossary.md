@@ -196,6 +196,17 @@ layers of the image were created using the recipients
 [public key](#public-key) and only the recipient has the corresponding
 [private key](#private-key).
 
+To perform the decryption, the
+[Kata Containers agent](https://github.com/kata-containers/kata-containers/wiki/Glossary.md#agent)
+calls the [Attestation Agent](#attestation-agent)'s [`UnwrapKey`](#unwrapkey) API, specifying the following details:
+
+- [Key Broker Client](#key-broker-client) name
+- [Key Broker Server](#key-broker-service) URI
+- Image layer annotation details
+
+The Attestation Agent then returns the decrypted
+[PLBCO](Acronyms#plbco), including the [LEK](Acronyms#lek).
+
 ### DIE triad
 
 An extension to the [CIA triad](#cia-triad) that adds the following
@@ -416,13 +427,8 @@ The [Key Provider Protocol](https://github.com/containers/ocicrypt/blob/main/doc
 provides a protocol for handling [Wrapped keys](#wrapped-key). It
 defines the following APIs:
 
-- `WrapKey`
-
-  Used to [wrap a key](#wrapped-key) as part of the [encryption](#encryption) process.
-
-- `UnWrapKey`
-
-  Unwraps a [wrapped key](#wrapped-key) as part of the [decryption](#decryption) process.
+- [`WrapKey`](#wrapkey)
+- [`UnWrapKey`](#unwrapkey)
 
 ### Key Provider Service
 
@@ -677,6 +683,12 @@ system to be attested.
 
 ## U
 
+### `UnWrapKey`
+
+A [Key Provider Protocol](#key-provider-protocol) API that
+unwraps (or unpacks) a [wrapped key](#wrapped-key) as part of the
+[decryption](#decryption) process.
+
 ### Userspace I/O
 
 Linux kernel feature that allows device drivers to be run outside the kernel:
@@ -699,6 +711,11 @@ TODO: Add explanation of relevance for CC.
 TODO: Add explanation of relevance for CC.
 
 ## W
+
+### `WrapKey`
+
+A [Key Provider Protocol](#key-provider-protocol) API that
+[wraps a key](#wrapped-key) as part of the [encryption](#encryption) process.
 
 ### Wrapped key
 
