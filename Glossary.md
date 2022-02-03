@@ -497,13 +497,22 @@ control for cloud native environments.
 
 ### Platform Configuration Register
 
+TODO: Add explanation.
+
 ### Platform Diffie-Hellman Key
+
+TODO: Add explanation.
 
 ### Policy File
 
 A JSON file called `policy.json` which is a required artefact that
 specifies how [Encrypted Container Images](#encrypted-container-image)
 are [pulled](#pull) from a [registry](#registry).
+
+### Protected Container Image
+
+An [Encrypted Container Image](#encrypted-container-image) that has
+also been [signed](#signing).
 
 ### Protected Execution Facility
 
