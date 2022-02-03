@@ -684,7 +684,8 @@ The protocol used is defined by the [Key Provider Protocol](#key-provider-protoc
 
 ### `Zstandard`
 
-A [compression algorithm](https://en.wikipedia.org/wiki/Zstandard).
+A [compression algorithm](https://en.wikipedia.org/wiki/Zstandard)
+also referred to as `zstd`.
 
 TODO: Add explanation of relevance for CC.
 

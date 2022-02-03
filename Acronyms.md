@@ -398,7 +398,7 @@ See also [GUID](#guid).
 
 ### `zstd`
 
-A [standard compression algorithm](https://en.wikipedia.org/wiki/Zstandard).
+[`Zstandard`](Glossary#zstandard).
 
 ---
 
