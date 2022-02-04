@@ -209,6 +209,8 @@ The Attestation Agent then communicates these details to the
 [KBS](Acronyms#kbs) and returns the decrypted
 [PLBCO](Acronyms#plbco), including the [LEK](Acronyms#lek).
 
+See also [Encryption](#encryption).
+
 ### DIE triad
 
 An extension to the [CIA triad](#cia-triad) that adds the following
@@ -291,6 +293,8 @@ Steps:
 
 The encrypted image and the wrapped key can then be uploaded to a public
 registry ([distribution](#distribution)).
+
+See also [Decryption](#decryption).
 
 ### Extensible Firmware Interface
 
