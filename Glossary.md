@@ -289,7 +289,7 @@ Steps:
 
 - The wrapped key is added to the container image manifest
 
-  The key becomes part of the encrypted PLBCO.
+  The key becomes part of the encrypted [PLBCO](Acronyms#plbco).
 
 The encrypted image and the wrapped key can then be uploaded to a public
 registry ([distribution](#distribution)).
