@@ -660,7 +660,7 @@ Note the difference between this key and a [public key](#public-key)
 or [private key](#private-key): if you possess the symmetric key, you
 have "full control" over encryption and decryption.
 
-In the context of Confidential Containers, this key is used to
+In the context of Confidential Containers, a symmetric key is used to
 [encrypt](#encryption) and [decrypt](#decryption) an
 [image](#encrypted-container-image).
 
