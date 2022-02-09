@@ -660,9 +660,12 @@ Note the difference between this key and a [public key](#public-key)
 or [private key](#private-key): if you possess the symmetric key, you
 have "full control" over encryption and decryption.
 
-In the context of Confidential Containers, a symmetric key is used to
+In the context of Confidential Containers, a [wrapped symmetric key](#wrapped-key) is used to
 [encrypt](#encryption) and [decrypt](#decryption) an
-[image](#encrypted-container-image).
+[image](#encrypted-container-image): the underlying
+symmetric key is protected since it is encoded with the [Key Encryption Key](#key-encryption-key).
+
+See also: [Encryption](#encryption).
 
 ## T
 
