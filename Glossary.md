@@ -188,7 +188,7 @@ Generally refers to decoding the encrypted layers in an
 [Encrypted Container Image](#encrypted-container-image).
 
 Before the image can be decrypted it needs to be [pulled](#pull)
-from an image registry.
+from an image [registry](#registry).
 
 When the encrypted image is available locally, only the intended
 recipient of the image will be able to decrypt it since the encrypted
@@ -202,7 +202,7 @@ calls the [Attestation Agent](#attestation-agent)'s [`UnwrapKey`](#unwrapkey) AP
 specifying the following details:
 
 - [Key Broker Client](#key-broker-client) name
-- [Key Broker Server](#key-broker-service) URI
+- [Key Broker Service](#key-broker-service) URI
 - The Image layer annotation details.
 
 The Attestation Agent then communicates these details to the
