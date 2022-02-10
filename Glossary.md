@@ -775,9 +775,9 @@ The protocol used is defined by the [Key Provider Protocol](#key-provider-protoc
 ### `Zstandard`
 
 A [compression algorithm](https://en.wikipedia.org/wiki/Zstandard)
-also referred to as `zstd`.
-
-TODO: Add explanation of relevance for CC.
+also referred to as `zstd`, used by the
+[`image-rs`](https://github.com/confidential-containers/image-rs)
+project to handle [compressed container image layers](#image-specification).
 
 ### `zstd`
 
