@@ -330,7 +330,7 @@ platform, may need to provide secrets to the guest or be part of the
 
 TODO: Add explanation of relevance for CC.
 
-# Gramine Shielded Containers
+### Gramine Shielded Containers
 
 [GSC](https://github.com/gramineproject/gsc) refers to containers
 protected by [Intel SGX](#software-guard-extensions)
