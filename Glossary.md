@@ -40,7 +40,7 @@ See [Attestation agent](#attestation-agent).
 A user space authentication service.
 
 The [Attestation Agent](https://github.com/confidential-containers/attestation-agent)
-provides secrets to guest user space after facilitating the measurement of the
+provides secrets to guest user space after facilitating the [measurement](#measurement) of the
 guest. Usually these secrets are container decryption keys used by
 [`ocicrypt-rs`](https://github.com/containers/ocicrypt-rs) to decrypt
 confidential workloads.
@@ -235,7 +235,8 @@ to the [Encrypted Container Image](#encrypted-container-image) method.
 
 ### Enclave
 
-A secure set of resources.
+A secure set of resources. The term is used extensively when referring
+to [Software Guard Extensions](#software-guard-extensions).
 
 ### Enclave Attestation Architecture
 
@@ -328,6 +329,12 @@ platform, may need to provide secrets to the guest or be part of the
 ### Galois/Counter Mode
 
 TODO: Add explanation of relevance for CC.
+
+# Gramine Shielded Containers
+
+[GSC](https://github.com/gramineproject/gsc) refers to containers
+protected by [Intel SGX](#software-guard-extensions)
+[enclaves](#enclave) using the [Gramine Library OS](https://gramine.readthedocs.io).
 
 ### Graphics Output Protocol
 
@@ -486,7 +493,8 @@ and possibly modify a secure communication between two parties.
 
 ### Measurement
 
-TODO: Add explanation.
+A [signed](#signing) document that provides details of a system
+artefact, such as an [SGX](Acronyms#sgx) [enclave](#enclave).
 
 ## N
 

@@ -118,6 +118,10 @@ Firmware.
 
 [Guest owner proxy](Glossary#guest-owner-proxy), another term for [Key Broker Service](Glossary#key-broker-service). In the context of EFI firmware, refers to [Graphics output protocol](https://edk2-docs.gitbook.io/edk-ii-uefi-driver-writer-s-guide/23_graphics_driver_design_guidelines/232_graphics_output_protocol_implementation).
 
+## GSC
+
+[Gramine Shielded Containers](Glossary#gramine-shielded-containers).
+
 ### GUID
 
 [Globally Unique Identifier](https://en.wikipedia.org/wiki/Universally_unique_identifier).
