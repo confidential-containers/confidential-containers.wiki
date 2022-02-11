@@ -333,11 +333,20 @@ platform, may need to provide secrets to the guest or be part of the
 
 TODO: Add explanation of relevance for CC.
 
+### Gramine
+
+A [`libOS`](#library-os) for [Software Guard Extensions](#software-guard-extensions).
+
+See:
+
+- https://github.com/gramineproject
+
 ### Gramine Shielded Containers
 
 [GSC](https://github.com/gramineproject/gsc) refers to containers
 protected by [Intel SGX](#software-guard-extensions)
-[enclaves](#enclave) using the [Gramine Library OS](https://gramine.readthedocs.io).
+[enclaves](#enclave) using the [Gramine](#gramine)
+[Library OS](#library-os).
 
 ### Graphics Output Protocol
 
@@ -479,6 +488,14 @@ that implements the [Key Provider Protocol](#key-provider-protocol) API.
 In the encrypted [image specification](#image-specification), the Layer
 Encryption Key is an encryption key specific to each individual layer in the
 [Encrypted Container Image](#encrypted-container-image).
+
+### Library OS
+
+A "`libOS`" is a lightweight "runtime" for applications running inside an
+[Enclave](#enclave). It is usually implemented as a shared library and
+provides support for `libc` and system calls.
+
+An example is [Gramine](#gramine).
 
 ### Linux Unified Key Setup
 
