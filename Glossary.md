@@ -238,6 +238,9 @@ to the [Encrypted Container Image](#encrypted-container-image) method.
 A secure set of resources. The term is used extensively when referring
 to [Software Guard Extensions](#software-guard-extensions).
 
+For more details, see the [definition](https://github.com/kata-containers/kata-containers/wiki/Glossary#enclave)
+in the Kata Containers Glossary.
+
 ### Enclave Attestation Architecture
 
 A set of mechanisms, initially defined in [Inclavare Containers](https://inclavare-containers.io/en/),
