@@ -33,6 +33,14 @@
 
 [Authenticated encryption with associated data](https://en.wikipedia.org/wiki/Authenticated_encryption).
 
+### AP
+
+IBM [Adjunct Processor](Glossary#adjunct-processor).
+
+### AS
+
+[Attestation server](Glossary#attestation-server).
+
 ## B
 
 ## C

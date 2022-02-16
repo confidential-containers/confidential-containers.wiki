@@ -21,6 +21,10 @@
 
 ## A
 
+### Adjunct Processor
+
+IBM Adjunct Processor (AP) is the bus used by IBM Crypto Express hardware security modules on IBM Z & LinuxONE (s390x).
+
 ### Asymmetric encryption
 
 A form of cryptography that uses different keys for encryption and
@@ -66,6 +70,11 @@ out secret provisioning in conjunction with a trusted
   encrypted payload stored in the image layer annotation.
 
 See [Encrypted Container Image](#encrypted-container-image).
+
+### Attestation server
+
+A server, such as the [attestation agent](#attestation-agent), that
+provides [attestation](#attestation) services.
 
 ### Authenticated Encryption
 
