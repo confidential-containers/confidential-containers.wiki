@@ -118,7 +118,7 @@ Arm [confidential computing technology](#confidential-computing-technology).
 | Vendor | Architecture | Technology |
 |-|-|-|
 | AMD | `x86_64`, `amd64` | [SEV-ES, SEV-SNP](#secure-encrypted-virtualization) |
-| ARM | `aarch64` | CCA |
+| ARM | `aarch64` | [CCA](#confidential-computing-architecture) |
 | IBM | Power (`ppc64le`) | [PEF](#protected-execution-facility) |
 | IBM | Z & LinuxONE (`s390x`) | [SE](#secure-execution-for-linux) |
 | Intel | `x86_64`, `amd64` | [TDX](#trusted-domain-extensions) |
