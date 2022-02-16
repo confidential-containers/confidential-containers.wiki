@@ -54,6 +54,10 @@ IBM [Adjunct Processor](Glossary#adjunct-processor).
 [Confidential Computing](https://github.com/confidential-containers) or
 [Confidential Containers](https://github.com/confidential-containers).
 
+### CCA
+
+ARM [Confidential Computing Architecture](Glossary#confidential-computing-architecture).
+
 ### CCC
 
 [Confidential Computing Consortium](https://confidentialcomputing.io).
@@ -276,6 +280,10 @@ policy-based control for cloud native environments.
 [Remote Attestation Procedures](https://datatracker.ietf.org/doc/html/draft-ietf-rats-architecture-12.txt).
 
 ## S
+
+### SE
+
+IBM [Secure Execution](Glossary#secure-execution-for-linux).
 
 ### SECL-DC
 

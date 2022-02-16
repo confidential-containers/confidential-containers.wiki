@@ -107,6 +107,22 @@ The three desirable features of a secure system:
 A form of computing that [protects in-use data](https://spectrum.ieee.org/what-is-confidential-computing),
 as opposed to data at rest (in persistent storage) or in transit (network communications).
 
+See [Confidential Computing Technology](#confidential-computing-technology).
+
+### Confidential Computing Architecture
+
+Arm [confidential computing technology](#confidential-computing-technology).
+
+### Confidential Computing Technology
+
+| Vendor | Architecture | Technology |
+|-|-|-|
+| AMD | `x86_64`, `amd64` | [SEV-ES, SEV-SNP](#secure-encrypted-virtualization) |
+| ARM | `aarch64` | CCA |
+| IBM | Power (`ppc64le`) | [PEF](#protected-execution-facility) |
+| IBM | Z & LinuxONE (`s390x`) | [SE](#secure-execution-for-linux) |
+| Intel | `x86_64`, `amd64` | [TDX](#trusted-domain-extensions) |
+
 ### Confidential Containers
 
 An application of [confidential computing](#confidential-computing) to run containers.
