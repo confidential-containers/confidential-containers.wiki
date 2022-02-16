@@ -716,6 +716,11 @@ A Linux kernel `iSCSI` target (server):
 
 [TCM](Acronyms#tcm) in Userspace. A UIO `iSCSI` target (server).
 
+### Tenant
+
+The process which lives inside the
+[container](https://github.com/kata-containers/kata-containers/wiki/Glossary#container).
+
 ### Trusted Boot
 
 ### Trusted Domain Extensions
