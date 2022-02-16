@@ -718,7 +718,7 @@ A Linux kernel `iSCSI` target (server):
 
 ### Tenant
 
-The process which lives inside the
+The process which "owns" or lives inside the
 [container](https://github.com/kata-containers/kata-containers/wiki/Glossary#container).
 
 ### Trusted Boot
