@@ -445,11 +445,15 @@ A Key Broker Client (KBC) is a module of the
 and a client of a [Key Broker Service](#key-broker-service) (KBS).
  A KBC carries out whatever operations
 are required from a guest to facilitate a measurement and receives
-secrets from a trusted [KBS](Acronyms#kbs). An _online_ KBC creates a
-persistent secure connection with a KBS that can be used to receive
-secrets for the duration of the guest. An _offline_ KBC does not have
-a persistent secure connection and instead relies on secret material
-injected at startup or provided via a secure boot image.
+secrets from a trusted [KBS](Acronyms#kbs).
+
+- An _online_ KBC creates a
+  persistent secure connection with a KBS that can be used to receive
+  secrets for the duration of the guest.
+
+- An _offline_ KBC does not have
+  a persistent secure connection and instead relies on secret material
+  injected at startup or provided via a secure boot image.
 
 ### Key Broker Service
 
