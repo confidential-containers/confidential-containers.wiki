@@ -255,6 +255,10 @@ policy-based control for cloud native environments.
 
 [Protected Execution Facility](Glossary#protected-execution-facility).
 
+### PEM
+
+[Privacy Enhanced Mail](Glossary#privacy-enhanced-mail).
+
 ### PKCS
 
 [Public Key Cryptography Standards](https://en.wikipedia.org/wiki/PKCS).

@@ -579,6 +579,10 @@ A JSON file called `policy.json` which is a required artefact that
 specifies how [Encrypted Container Images](#encrypted-container-image)
 are [pulled](#pull) from a [registry](#registry).
 
+### Privacy Enhanced Mail
+
+A [`base64` (ASCII) encoded digital signature](https://en.wikipedia.org/wiki/Privacy-Enhanced_Mail).
+
 ### Protected Container Image
 
 An [Encrypted Container Image](#encrypted-container-image) that has
