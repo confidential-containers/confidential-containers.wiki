@@ -41,13 +41,14 @@ See [Attestation agent](#attestation-agent).
 
 ### Attestation agent
 
-A user space authentication service.
+A user space authentication service that provides services to an
+[encrypted container library](#encrypted-container-library) to help
+decrypt the encrypted image layers.
 
 The [Attestation Agent](https://github.com/confidential-containers/attestation-agent)
 provides secrets to guest user space after facilitating the [measurement](#measurement) of the
 guest. Usually these secrets are container decryption keys used by
-[`ocicrypt-rs`](https://github.com/containers/ocicrypt-rs) to decrypt
-confidential workloads.
+the encrypted container library to decrypt confidential workloads.
 
 The Attestation Agent has a modular interface that supports many
 different [Key Broker Clients](#key-broker-client) (KBCs). KBCs carry
@@ -66,8 +67,16 @@ out secret provisioning in conjunction with a trusted
 
 - [Decryption](#decryption)
 
-  A `KeyProvider` gRPC call makes the agent request the KBS to decrypt the
-  encrypted payload stored in the image layer annotation.
+  An [encrypted container library](#encrypted-container-library) makes an
+  [`UnWrapKey`](#unwrapkey) `KeyProvider` gRPC call. The agent selects
+  the appropriate [KBC](#key-broker-client) by looking at the name
+  specified in the `UnwrapKey` call and uses this to call the
+  appropriate KBS to decrypt the encrypted payload stored in the image
+  layer annotation.
+
+Decoupling the encrypted container library from the KBS implementations
+provides flexibility since the agent can provide a generic, consistent
+interface to potentially differing KBS implementations.
 
 See [Encrypted Container Image](#encrypted-container-image).
 
@@ -293,6 +302,14 @@ encrypted layer metadata.
 
 See [Encryption](#encryption) and [Decryption](#decryption).
 
+### Encrypted Container Library
+
+Projects such as
+[`ocicrypt`](https://github.com/containers/ocicrypt) and
+[`ocicrypt-rs`](https://github.com/containers/ocicrypt-rs) that
+implement the encrypted layer media type of the
+[OCI image specification](#image-specification).
+
 ### Encryption
 
 Generally refers to encoding one or more layers in an
@@ -454,6 +471,14 @@ secrets from a trusted [KBS](Acronyms#kbs).
 - An _offline_ KBC does not have
   a persistent secure connection and instead relies on secret material
   injected at startup or provided via a secure boot image.
+
+### Key Broker Client instance
+
+A specific instance of the
+
+An instantiated [Key Broker Client](#key-broker-client) object that
+exists in the [Attestation Agent](#attestation-agent) and which
+actually handles [`UnWrapKey`] requests.
 
 ### Key Broker Service
 
