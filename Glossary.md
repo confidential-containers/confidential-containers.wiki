@@ -231,9 +231,11 @@ layers of the image were created using the recipients
 [private key](#private-key).
 
 To perform the decryption, the
-[Kata Containers agent](https://github.com/kata-containers/kata-containers/wiki/Glossary.md#agent)
-calls the [Attestation Agent](#attestation-agent)'s [`UnwrapKey`](#unwrapkey) API for each layer in the image,
-specifying the following details:
+[Kata Containers agent](https://github.com/kata-containers/kata-containers/wiki/Glossary.md#agent),
+via the [encrypted container library](#encrypted-container-library),
+calls the [Attestation Agent](#attestation-agent)'s
+[`UnwrapKey`](#unwrapkey) API for each layer in the image, specifying
+the following details:
 
 - [Key Broker Client](#key-broker-client) name
 - [Key Broker Service](#key-broker-service) URI
