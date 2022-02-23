@@ -279,6 +279,10 @@ policy-based control for cloud native environments.
 
 ## R
 
+### RA
+
+[Remote attestation](Glossary#remote-attestation).
+
 ### RATS
 
 [Remote Attestation Procedures](https://datatracker.ietf.org/doc/html/draft-ietf-rats-architecture-12.txt).

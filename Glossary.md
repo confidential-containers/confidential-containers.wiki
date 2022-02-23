@@ -670,6 +670,11 @@ TODO: Add explanation.
 
 See [Container Image Registry](#container-image-registry).
 
+### Remote attestation
+
+[Attestation](#attestation) between two parties on different physical
+hardware systems.
+
 ### Remote attestation procedures
 
 [Remote Attestation Procedures](https://datatracker.ietf.org/doc/html/draft-ietf-rats-architecture-12.txt) (RATS)
