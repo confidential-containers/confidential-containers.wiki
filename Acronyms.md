@@ -313,7 +313,7 @@ and the hypervisor from one another.
 Adds CPU state integrity protection to SEV by encrypting all CPU register
 contents in the hypervisor-accessible state.
 
-## SEV-SNP
+### SEV-SNP
 
 [AMD's Secure Encrypted Virtualization Secure Nested Paging](https://www.amd.com/system/files/TechDocs/SEV-SNP-strengthening-vm-isolation-with-integrity-protection-and-more.pdf).
 SEV-SNP extends [SEV-ES](#sev-es) to provide integrity protection for memory pages,
