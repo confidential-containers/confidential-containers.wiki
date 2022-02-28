@@ -289,6 +289,10 @@ policy-based control for cloud native environments.
 
 ## S
 
+### SCE
+
+[Secure Code Execution](Glossary#secure-code-execution).
+
 ### SE
 
 IBM [Secure Execution](Glossary#secure-execution-for-linux).

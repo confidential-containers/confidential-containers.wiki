@@ -681,6 +681,14 @@ hardware systems.
 
 ## S
 
+### Secure Code Execution
+
+A [Trusted Execution Environment](#trusted-execution-environment) that
+allows code to be executed privately and in a tamper proof manner.
+
+See [Confidential Computing Technology](#confidential-computing-technology)
+and [Software Guard Extension](#software-guard-extensions).
+
 ### Secure Execution for Linux
 
 IBM SE is a hardware-based security technology built into IBM Z & LinuxONE systems.
