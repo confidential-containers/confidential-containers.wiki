@@ -785,28 +785,32 @@ A Linux kernel `iSCSI` target (server):
 The process which "owns" or lives inside the
 [container](https://github.com/kata-containers/kata-containers/wiki/Glossary#container).
 
-### Trusted Boot
-
-### Trusted Domain Extensions
-
-See [TDX in the Kata Containers Glossary](https://github.com/kata-containers/kata-containers/wiki/Glossary#tdx).
-
-### TDX Virtual Firmware
-
-### Trusted Computing Base.
-
-### Trust Domain
-
 ### Transparent Data Encryption
 
 [Transparent Data Encryption](https://en.wikipedia.org/wiki/Transparent_data_encryption)
 TODO: Add explanation of relevance for CC.
+
+### Trusted Boot
+
+### TDX Virtual Firmware
+
+### Trust Domain
+A virtual machine protected by [Intel(r) Trust Domain Extensions](https://www.intel.com/content/www/us/en/developer/articles/technical/intel-trust-domain-extensions.html)
 
 ### Trust Domain Extensions
 
 [Trust Domain Extensions](https://www.intel.com/content/www/us/en/developer/articles/technical/intel-trust-domain-extensions.html) (TDX) is
 one of Intel's core technology for [confidential computing](#confidential-computing). See
 [TDX in the Kata Containers Glossary](https://github.com/kata-containers/kata-containers/wiki/Glossary#tdx).
+
+### Trusted Domain Extensions
+
+Trust Domain Extensions is sometimes miswritten as _Trusted_ rather than _Trust_.
+See [TDX in the Kata Containers Glossary](https://github.com/kata-containers/kata-containers/wiki/Glossary#tdx).
+
+### Trusted Computing Base
+The amount of the system relied on for secure operation of the workload in question.
+See [Trusted Computing Base](https://en.wikipedia.org/wiki/Trusted_computing_base).
 
 ### Trusted Execution Environment
 
