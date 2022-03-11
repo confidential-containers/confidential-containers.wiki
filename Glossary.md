@@ -815,7 +815,8 @@ See [Trusted Computing Base](https://en.wikipedia.org/wiki/Trusted_computing_bas
 ### Trusted Execution Environment
 
 A [Trusted Execution Environment](https://en.wikipedia.org/wiki/Trusted_execution_environment) (TEE)
-such as can be setup using a [TPM](#trusted-platform-module), [SGX](Glossary#sgx), [TDX](Glossary#tdx) or [SEV](Glossary#sev).
+is a secure partitioning of memory and compute.
+It is implemented through technologies like [SGX](Glossary#sgx), [TDX](Glossary#tdx) or [SEV](Glossary#sev).
 
 ### Transport Layer Security
 
