@@ -816,7 +816,7 @@ See [Trusted Computing Base](https://en.wikipedia.org/wiki/Trusted_computing_bas
 
 A [Trusted Execution Environment](https://en.wikipedia.org/wiki/Trusted_execution_environment) (TEE)
 is a secure partitioning of memory and compute.
-It is implemented through technologies like [SGX](Glossary#sgx), [TDX](Glossary#tdx) or [SEV](Glossary#sev).
+It is implemented through technologies like [SGX](Acronymns#sgx), [TDX](Acronyms#tdx) or [SEV](Acronyms#sev).
 
 ### Transport Layer Security
 
