@@ -29,3 +29,13 @@ Github View
 
 - Finally Authorise Fossa using your Github Account (??Should we eventually setup a service account for this??)
 
+## Add a Project
+- Add Projects
+
+<img width="240" alt="FossaAddProject" src="https://user-images.githubusercontent.com/8748661/165549435-54f7f1f0-461f-474a-9647-d85e711d80ca.png">
+
+- Quick Import - From Github
+- select Confidential Container organization from drop down and should now see list of repositories
+<img width="600" alt="Screenshot 2022-04-27 at 22 23 44" src="https://user-images.githubusercontent.com/8748661/165633607-16f3652d-2850-42c3-8e82-c10c80f9ab93.png">
+- Check a repository and import
+
