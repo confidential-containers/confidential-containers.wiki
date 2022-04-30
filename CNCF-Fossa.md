@@ -49,5 +49,17 @@ Github View
 - [Scan 30th April 2022](https://app.fossa.com/reports/52bcc8b8-7945-41f4-a16a-d5abad5b3bec)
   - [ocicrypt-rs_issues.csv](https://github.com/confidential-containers/community/files/8597870/ocicrypt-rs_issues.csv)
 
+### [operator](https://github.com/confidential-containers/operator)
+- [Scan 30th April 2022] (https://app.fossa.com/projects/git%2Bgithub.com%2Fconfidential-containers%2Foperator?utm_source=share_link)
+  - No Issues found
+
+### [td-shim](https://github.com/confidential-containers/td-shim)
+- [Scan 30th April 2022](https://app.fossa.com/reports/0014190f-ba5e-492f-8fa3-d0b17c8757fe)
+  - [td-shim_issues.csv](https://github.com/confidential-containers/community/files/8597922/td-shim_issues.csv)
+
+
+
+
+
 
 
