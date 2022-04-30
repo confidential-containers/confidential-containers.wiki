@@ -50,7 +50,7 @@ Github View
   - [ocicrypt-rs_issues.csv](https://github.com/confidential-containers/community/files/8597870/ocicrypt-rs_issues.csv)
 
 ### [operator](https://github.com/confidential-containers/operator)
-- [Scan 30th April 2022] (https://app.fossa.com/projects/git%2Bgithub.com%2Fconfidential-containers%2Foperator?utm_source=share_link)
+- [Scan 30th April 2022](https://app.fossa.com/projects/git%2Bgithub.com%2Fconfidential-containers%2Foperator?utm_source=share_link)
   - No Issues found
 
 ### [td-shim](https://github.com/confidential-containers/td-shim)
