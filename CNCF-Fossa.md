@@ -40,3 +40,14 @@ Github View
 
 - Check a repository and import
 
+## Initial Repository License Status
+### [image-rs](https://github.com/confidential-containers/image-rs)
+- [Scan 29th April 2022](https://app.fossa.com/reports/2f5cd632-9856-4807-885f-d2d405f0913f)
+  - [images-rs_issues.csv](https://github.com/confidential-containers/community/files/8597863/images-rs_issues.csv)
+
+### [ocicrypt-rs](https://github.com/confidential-containers/ocicrypt-rs) 
+- [Scan 30th April 2022](https://app.fossa.com/reports/52bcc8b8-7945-41f4-a16a-d5abad5b3bec)
+  - [ocicrypt-rs_issues.csv](https://github.com/confidential-containers/community/files/8597870/ocicrypt-rs_issues.csv)
+
+
+
