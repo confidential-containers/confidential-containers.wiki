@@ -66,28 +66,37 @@ Github View
    - [attestation-agent_issues.csv](https://github.com/confidential-containers/community/files/8620115/attestation-agent_issues.csv)
 
 ### [Attestation Service](https://github.com/confidential-containers/attestation-service)
-- [Scan]
-  - Issues?
+- [Scan 8th May 2022](https://app.fossa.com/reports/87dbb92a-d0fd-4b87-bf1f-aeea54b02222)
+  - No Issues
 
 ### [kbs](https://github.com/confidential-containers/kbs)
-- [Scan]
-  - Issues?
+- [Scan 8th May 2022](https://app.fossa.com/reports/2a37dd94-5219-4cba-9f44-6c956fb64a35)
+  - No Issues found
 
-### [simple-kbs]
-- [Scan]
-  - Issues?
+### [simple-kbs](https://github.com/confidential-containers/simple-kbs)
+- [Scan 8th May 2022](https://app.fossa.com/reports/489ce25c-10bf-4b6c-b108-d09d4be906fe)
+  - No Issues found
 
 ### [cloud-api-adaptor](https://github.com/confidential-containers/cloud-api-adaptor)
-- [Scan]
-  - Issues?
+- [Scan 8th May 2022](https://app.fossa.com/reports/adb84341-5ddd-4d57-9ab0-a89c7b10492a)
+  - No Issues found
 
-## Possible repos???
-- https://github.com/confidential-containers/tests-CCv0
-- https://github.com/confidential-containers/kata-containers-CCv0
-- https://github.com/confidential-containers/community
-- https://github.com/confidential-containers/.github
-- https://github.com/confidential-containers/documentation
-- https://github.com/confidential-containers/containerd
+### [community](https://github.com/confidential-containers/community)
+- [Scan 8th May 2022]()
+  - No Issues found
+
+### [.github](https://github.com/confidential-containers/.github)
+- [Scan 8th May 2022]()
+  - No Issues found
+
+### [documentation](https://github.com/confidential-containers/documentation)
+- [Scan 8th May 2022]()
+  - No Issues found
+
+## Other repos
+- https://github.com/confidential-containers/tests-CCv0 (Working with kata community)
+- https://github.com/confidential-containers/kata-containers-CCv0 (Working with kata community)
+- https://github.com/confidential-containers/containerd (A CNCF project so will be OK)
 
 
 
