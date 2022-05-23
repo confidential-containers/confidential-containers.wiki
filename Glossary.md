@@ -78,6 +78,8 @@ Decoupling the encrypted container library from the KBS implementations
 provides flexibility since the agent can provide a generic, consistent
 interface to potentially differing KBS implementations.
 
+In [RATS](#remote-attestation-procedures) parlance, the AA is the _"attester"_.
+
 See [Encrypted Container Image](#encrypted-container-image).
 
 ### Attestation server
@@ -90,7 +92,7 @@ provides [attestation](#attestation) services.
 Verifies the [measurement](#measurement) provided to it by the
 [key broker service](#key-broker-service).
 
-In [IETF](https://www.ietf.org) parlance, the AS is the _"verifier"_.
+In [RATS](#remote-attestation-procedures) parlance, the AS is the _"verifier"_.
 
 ### Authenticated Encryption
 
@@ -496,7 +498,7 @@ and conditionally provides secrets to a [Key Broker Client](#key-broker-client).
 Note that this can also be called "Key Broker Server" or
 [Guest Owner Proxy](#guest-owner-proxy).
 
-In [IETF](https://www.ietf.org) parlance, the KBS is the _"relaying party"_.
+In [RATS](#remote-attestation-procedures) parlance, the KBS is the _"relaying party"_.
 
 The KBS:
 
@@ -692,9 +694,11 @@ See [Container Image Registry](#container-image-registry).
 [Attestation](#attestation) between two parties on different physical
 hardware systems.
 
-### Remote attestation procedures
+### Remote ATtestation procedureS
 
-[Remote Attestation Procedures](https://datatracker.ietf.org/doc/html/draft-ietf-rats-architecture-12.txt) (RATS)
+[Remote ATtestation ProcedureS](https://datatracker.ietf.org/doc/html/draft-ietf-rats-architecture-12.txt)
+(RATS) is an [IETF](https://www.ietf.org) specification that defines
+how a remote entity can assess the trustworthiness of a particular peer.
 
 ## S
 
