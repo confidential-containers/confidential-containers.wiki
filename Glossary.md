@@ -139,7 +139,7 @@ Arm [confidential computing technology](#confidential-computing-technology).
 | ARM | `aarch64` | [CCA](#confidential-computing-architecture) |
 | IBM | Power (`ppc64le`) | [PEF](#protected-execution-facility) |
 | IBM | Z & LinuxONE (`s390x`) | [SE](#secure-execution-for-linux) |
-| Intel | `x86_64`, `amd64` | [SGX](software-guard-extensions), [TDX](#trusted-domain-extensions) |
+| Intel | `x86_64`, `amd64` | [SGX](#software-guard-extensions), [TDX](#trusted-domain-extensions) |
 
 ### Confidential Containers
 
