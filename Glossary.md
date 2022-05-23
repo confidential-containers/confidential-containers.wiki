@@ -85,6 +85,13 @@ See [Encrypted Container Image](#encrypted-container-image).
 A server, such as the [attestation agent](#attestation-agent), that
 provides [attestation](#attestation) services.
 
+### Attestation service
+
+Verifies the [measurement](#measurement) provided to it by the
+[key broker service](#key-broker-service).
+
+In [IETF](https://www.ietf.org) parlance, the AS is the _"verifier"_.
+
 ### Authenticated Encryption
 
 A [form of encryption](https://en.wikipedia.org/wiki/Authenticated_encryption)
@@ -486,8 +493,18 @@ actually handles [`UnWrapKey`] requests.
 
 A Key Broker Service (KBS) is a trusted service that verifies guest measurements
 and conditionally provides secrets to a [Key Broker Client](#key-broker-client).
-Note that this can also be called "Key Broker Server" or [Guest Owner
-Proxy](#guest-owner-proxy).
+Note that this can also be called "Key Broker Server" or
+[Guest Owner Proxy](#guest-owner-proxy).
+
+In [IETF](https://www.ietf.org) parlance, the KBS is the _"relaying party"_.
+
+The KBS:
+
+- Provides services to the [attestation agent](#attestation-agent).
+- Sends the [measurement](#measurement) to the [Attestation service](#attestation-service)
+  which verifies it.
+- Requests a key from the [key management service](#key-management-service).
+- Returns the key to the attestation agent.
 
 ### Key Broker Service protocol
 
@@ -569,8 +586,8 @@ and possibly modify a secure communication between two parties.
 
 ### Measurement
 
-A [signed](#signing) document that provides details of a system
-artefact, such as an [SGX](Acronyms#sgx) [enclave](#enclave).
+A [signed](#signing) document that provides "evidence" of the system (details of a system
+artefact, such as an [SGX](Acronyms#sgx) [enclave](#enclave)).
 
 ## N
 

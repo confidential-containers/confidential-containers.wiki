@@ -39,7 +39,8 @@ IBM [Adjunct Processor](Glossary#adjunct-processor).
 
 ### AS
 
-[Attestation server](Glossary#attestation-server).
+- [Attestation server](Glossary#attestation-server).
+- [Attestation service](Glossary#attestation-service).
 
 ## B
 
@@ -285,7 +286,7 @@ policy-based control for cloud native environments.
 
 ### RATS
 
-[Remote Attestation Procedures](https://datatracker.ietf.org/doc/html/draft-ietf-rats-architecture-12.txt).
+[Remote ATtestation ProcedureS](https://datatracker.ietf.org/doc/html/draft-ietf-rats-architecture-12.txt).
 
 ## S
 
