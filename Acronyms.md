@@ -286,7 +286,7 @@ policy-based control for cloud native environments.
 
 ### RATS
 
-[Remote ATtestation ProcedureS](https://datatracker.ietf.org/doc/html/draft-ietf-rats-architecture-12.txt).
+[Remote Attestation Procedures](https://datatracker.ietf.org/doc/html/draft-ietf-rats-architecture-12.txt).
 
 ## S
 

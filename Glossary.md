@@ -694,9 +694,9 @@ See [Container Image Registry](#container-image-registry).
 [Attestation](#attestation) between two parties on different physical
 hardware systems.
 
-### Remote ATtestation procedureS
+### Remote Attestation procedures
 
-[Remote ATtestation ProcedureS](https://datatracker.ietf.org/doc/html/draft-ietf-rats-architecture-12.txt)
+[Remote Attestation Procedures](https://datatracker.ietf.org/doc/html/draft-ietf-rats-architecture-12.txt)
 (RATS) is an [IETF](https://www.ietf.org) specification that defines
 how a remote entity can assess the trustworthiness of a particular peer.
 
