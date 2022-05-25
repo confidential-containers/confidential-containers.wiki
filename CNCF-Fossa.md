@@ -98,5 +98,9 @@ Github View
 - https://github.com/confidential-containers/kata-containers-CCv0 (Working with kata community)
 - https://github.com/confidential-containers/containerd (A CNCF project so will be OK)
 
+# Addressing reported Issues
+Suggest to use servicedesk (https://cncfservicedesk.atlassian.net/servicedesk) which I believe is available to maintainers.
+- "File a Service Desk ticket with the topic of "Legal" (whatever that drop down is called) and cc @Amye Scavarda Perrin)"
 
+I have examined further and I am not sure it is a multiple license issue but rather that the deep scan is finding matches for license strings in some files within the source code repo of the dependency. Amye has been out of office until today Wed 25th May but I have reached out for further guidance.
 
