@@ -288,6 +288,10 @@ policy-based control for cloud native environments.
 
 [Remote Attestation Procedures](https://datatracker.ietf.org/doc/html/draft-ietf-rats-architecture-12.txt).
 
+### RCAR
+
+[Request Challenge Attestation Response](Glossary#request-challenge-attestation-response).
+
 ## S
 
 ### SCE

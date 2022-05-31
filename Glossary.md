@@ -700,6 +700,11 @@ hardware systems.
 (RATS) is an [IETF](https://www.ietf.org) specification that defines
 how a remote entity can assess the trustworthiness of a particular peer.
 
+### Request Challenge Attestation Response
+
+Method used by the
+[Key Broker Service](#key-broker-service) (KBS) to facilitate guest attestation and secret injection.
+
 ## S
 
 ### Secure Code Execution
