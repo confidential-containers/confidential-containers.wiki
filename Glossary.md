@@ -498,7 +498,7 @@ and conditionally provides secrets to a [Key Broker Client](#key-broker-client).
 Note that this can also be called "Key Broker Server" or
 [Guest Owner Proxy](#guest-owner-proxy).
 
-In [RATS](#remote-attestation-procedures) parlance, the KBS is the _"relaying party"_.
+In [RATS](#remote-attestation-procedures) parlance, the KBS is the _"relying party"_.
 
 The KBS:
 
