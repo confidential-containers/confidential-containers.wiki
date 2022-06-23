@@ -615,7 +615,7 @@ control for cloud native environments.
 
 Functions provided by [Gramine](#Gramine)'s libOS that provide host
 ABI support for workloads running inside an
-[SGX](#software-guard-extension) enclave.
+[SGX](#software-guard-extensions) enclave.
 
 ### Platform Configuration Register
 
