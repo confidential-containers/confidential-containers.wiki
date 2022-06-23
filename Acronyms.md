@@ -246,7 +246,7 @@ policy-based control for cloud native environments.
 
 ### PAL
 
-[Platform Adaptation Layer](Glossary#platform-adaption-layer).
+[Platform Adaptation Layer](Glossary#platform-adaptation-layer).
 
 ### PCR
 
