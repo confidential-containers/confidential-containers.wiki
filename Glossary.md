@@ -611,6 +611,12 @@ control for cloud native environments.
 
 ## P
 
+### Platform Adaptation Layer
+
+Functions provided by [Gramine](#Gramine)'s libOS that provide host
+ABI support for workloads running inside an
+[SGX](#software-guard-extension) enclave.
+
 ### Platform Configuration Register
 
 TODO: Add explanation.
