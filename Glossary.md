@@ -579,6 +579,13 @@ is the Linux disk encryption specification used by `dm-crypt` and `cryptsetup`.
 Confidential containers will use LUKS for in-guest storage, in order to ensure
 that data at rest remains inaccessible to the host.
 
+### Local attestation
+
+[Attestation](#attestation) between two parties on the same physical
+hardware system.
+
+The opposite of [Remote attestation](#remote-attestation).
+
 ## M
 
 ### Man-in-the-middle
@@ -699,6 +706,8 @@ See [Container Image Registry](#container-image-registry).
 
 [Attestation](#attestation) between two parties on different physical
 hardware systems.
+
+The opposite of [Local attestation](#local-attestation).
 
 ### Remote Attestation procedures
 

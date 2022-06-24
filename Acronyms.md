@@ -207,6 +207,10 @@ Infrastructure as a Service.
 
 ## L
 
+### LA
+
+[Local attestation](Glossary#local-attestation).
+
 ### LEK
 
 [Layer Encryption Key](Glossary#layer-encryption-key).
