@@ -33,6 +33,10 @@
 
 [Authenticated encryption with associated data](https://en.wikipedia.org/wiki/Authenticated_encryption).
 
+### AEK
+
+Algorithm Encryption Key.
+
 ### AP
 
 IBM [Adjunct Processor](Glossary#adjunct-processor).
