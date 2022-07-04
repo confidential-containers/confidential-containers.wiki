@@ -41,9 +41,10 @@ See [Attestation agent](#attestation-agent).
 
 ### Attestation agent
 
-A user space authentication service that provides services to an
-[encrypted container library](#encrypted-container-library) to help
-decrypt the encrypted image layers.
+A user space authentication service that runs as a daemon inside the
+VM guest. It provides services to an [encrypted container
+library](#encrypted-container-library) to help decrypt the encrypted
+image layers.
 
 The [Attestation Agent](https://github.com/confidential-containers/attestation-agent)
 provides secrets to guest user space after facilitating the [measurement](#measurement) of the
