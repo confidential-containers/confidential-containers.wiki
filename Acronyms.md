@@ -113,6 +113,10 @@ Another term for [CC](#cc).
 
 [Docker Content Trust](Glossary#docker-content-trust).
 
+### DSS
+
+[Digital Signature Standard](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.186-5.pdf)
+
 ## E
 
 ### E2E
