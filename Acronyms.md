@@ -95,6 +95,10 @@ AMD [Chip Endorsement Key](https://www.amd.com/system/files/TechDocs/55766_SEV-K
 
 Another term for [CC](#cc).
 
+## CRL
+
+[Certificate Revocation List](https://www.ietf.org/rfc/rfc3279.txt)
+
 ### CSI
 
 [Container Storage Interface](Glossary#container-storage-interface).
