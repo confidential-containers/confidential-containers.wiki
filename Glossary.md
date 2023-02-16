@@ -643,6 +643,10 @@ are [pulled](#pull) from a [registry](#registry).
 
 A [`base64` (ASCII) encoded digital signature](https://en.wikipedia.org/wiki/Privacy-Enhanced_Mail).
 
+### Platform Endorsement Key
+
+On [AMD SEV](Acronyms#sev), the firmware identifies itself by an asymmetric signing key generated during the one-time configuration steps taken before the platform may be put into production. This key is called the Platform Endorsement Key (PEK) and is used to sign the Platform Diffie-Hellman key (PDH). By signing this key, the firmware authenticates the cryptographic contexts built with the PDH. Reference: section 1.2.2 of [Secure Encrypted virtualization API](https://www.amd.com/system/files/TechDocs/55766_SEV-KM_API_Specification.pdf)
+
 ### Protected Container Image
 
 An [Encrypted Container Image](#encrypted-container-image) that has
