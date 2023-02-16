@@ -75,6 +75,10 @@ ARM [Confidential Computing Architecture](Glossary#confidential-computing-archit
 
 [Confidential Computing Consortium](https://confidentialcomputing.io).
 
+### CEK
+
+AMD [Chip Endorsement Key](https://www.amd.com/system/files/TechDocs/55766_SEV-KM_API_Specification.pdf). See also [VCEK](#vcek)
+
 ### CFV
 
 [Configuration Firmware Volume](Glossary#cfv).
@@ -447,7 +451,7 @@ See also [GUID](#guid).
 
 ### VCEK
 
-AMD [Versioned Chip Endorsement Key](https://www.amd.com/system/files/TechDocs/57230.pdf), derived from a chip-unique seed
+AMD [Versioned Chip Endorsement Key](https://www.amd.com/system/files/TechDocs/57230.pdf), derived from a chip-unique seed. See also [CEK](#cek)
 
 ### VLEK
 
