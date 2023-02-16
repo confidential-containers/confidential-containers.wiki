@@ -407,6 +407,10 @@ See [SEV-SNP](#sev-snp)
 
 [Secure Virtual Machine](Glossary#secure-virtual-machine).
 
+### SVSM
+
+[Secure VM Service Module](https://lore.kernel.org/linux-coco/ca480b3f-be7c-4c78-a69e-06771e578308@amd.com), services taking advantage of [VMPL](#vmpl) to 
+
 ## T
 
 ### TB
@@ -493,6 +497,9 @@ AMD [Versioned Loaded Endorsement Key](https://www.amd.com/system/files/TechDocs
 
 [Virtual Private Cloud](https://en.wikipedia.org/wiki/Virtual_private_cloud).
 
+### VMPL
+
+[Virtual Machine Privilege Level](https://www.amd.com/system/files/TechDocs/SEV-SNP-strengthening-vm-isolation-with-integrity-protection-and-more.pdf), a new optional feature in [AMD-SEV](#amd-sev) which allows a guest virtual machine to divide its address space into four levels, which can be used to provide hardware-isolated abstraction layers within a VM. See [SVSM](#svsm) for an application
 
 ## W
 
