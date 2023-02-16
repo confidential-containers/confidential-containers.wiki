@@ -441,9 +441,18 @@ See also [GUID](#guid).
 
 ## V
 
+### VCEK
+
+AMD [Versioned Chip Endorsement Key](https://www.amd.com/system/files/TechDocs/57230.pdf), derived from a chip-unique seed
+
+### VLEK
+
+AMD [Versioned Loaded Endorsement Key](https://www.amd.com/system/files/TechDocs/57230.pdf), derived from seed in Key Derivation Service (KDS), typically given to cloud provider.
+
 ### VPC
 
 [Virtual Private Cloud](https://en.wikipedia.org/wiki/Virtual_private_cloud).
+
 
 ## W
 
