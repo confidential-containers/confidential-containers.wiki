@@ -272,6 +272,10 @@ two forms of attack.
 
 ## O
 
+### OCA
+
+[Owner's Certificate Authority](https://github.com/virtee/sevctl), a certificate and key provided used to provision AMD SEV systems.
+
 ### OEM
 
 [Original Equipment Manufacturer](https://en.wikipedia.org/wiki/Original_equipment_manufacturer).
