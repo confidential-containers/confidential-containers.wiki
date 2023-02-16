@@ -197,6 +197,10 @@ Infrastructure as a Service.
 
 [Key broker service](Glossary#key-broker-service).
 
+### KDS
+
+AMD [Key Derivation Service](https://www.amd.com/system/files/TechDocs/57230.pdf), allowing cloud providers to generate keys for their customers.
+
 ### KEK
 
 [Key Encryption Key](Glossary#key-encryption-key).
@@ -447,7 +451,7 @@ AMD [Versioned Chip Endorsement Key](https://www.amd.com/system/files/TechDocs/5
 
 ### VLEK
 
-AMD [Versioned Loaded Endorsement Key](https://www.amd.com/system/files/TechDocs/57230.pdf), derived from seed in Key Derivation Service (KDS), typically given to cloud provider.
+AMD [Versioned Loaded Endorsement Key](https://www.amd.com/system/files/TechDocs/56860.pdf), derived from seed in Key Derivation Service (KDS), typically given to cloud provider.
 
 ### VPC
 
