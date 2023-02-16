@@ -308,6 +308,10 @@ policy-based control for cloud native environments.
 
 [Protected Execution Facility](Glossary#protected-execution-facility).
 
+### PEK
+
+AMD [Platform Endorsement Key](Glossary#platform-endorsement-key), an asymetric signing key generated during one-time configuration, used to sign the [PDH](#pdh).
+
 ### PEM
 
 [Privacy Enhanced Mail](Glossary#privacy-enhanced-mail).
