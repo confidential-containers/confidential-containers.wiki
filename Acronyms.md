@@ -123,6 +123,10 @@ Another term for [CC](#cc).
 
 [Enclave Attestation Architecture](Glossary#enclave-attestation-architecture).
 
+### ECDSA
+
+[Elliptical Curve Digital Signature Algorithm](https://en.wikipedia.org/wiki/Elliptic_Curve_Digital_Signature_Algorithm)
+
 ### EFI
 
 [Extensible Firmware Interface](https://en.wikipedia.org/wiki/Unified_Extensible_Firmware_Interface).
