@@ -139,6 +139,10 @@ Another term for [CC](#cc).
 
 [Enclave Held Data](Glossary#enclave-held-data).
 
+### ES
+
+See [SEV-ES](#sev-es)
+
 ## F
 
 ### FIPS
@@ -386,6 +390,10 @@ a family of cryptographically secure hash functions.
 [AMD's Secure Memory Encryption](https://developer.amd.com/wordpress/media/2013/12/AMD_Memory_Encryption_Whitepaper_v7-Public.pdf).
 Traditionally, this can also refer to [Subject Matter Expert](https://en.wikipedia.org/wiki/Subject-matter_expert)
 or [Small / Medium sized Enterprise](https://en.wikipedia.org/wiki/Small_and_medium-sized_enterprises).
+
+### SNP
+
+See [SEV-SNP](#sev-snp)
 
 ### SVM
 
