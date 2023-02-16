@@ -141,6 +141,10 @@ Another term for [CC](#cc).
 
 ## F
 
+### FIPS
+
+[Federal Information Processing Standards](https://en.wikipedia.org/wiki/Federal_Information_Processing_Standards)
+
 ### FV
 
 Firmware Volume, See [Configuration Firmware Volume](Glossary#configuration-firmware-volume).
