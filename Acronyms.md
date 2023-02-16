@@ -37,6 +37,14 @@
 
 Algorithm Encryption Key.
 
+### ARK
+
+AMD Root Key
+
+### ASK
+
+AMD SEV Key
+
 ### AP
 
 IBM [Adjunct Processor](Glossary#adjunct-processor).
