@@ -477,6 +477,10 @@ a standardized version of EFI.
 
 [Userspace I/O](Glossary#userspace-io).
 
+### UPM
+
+Unmapped Private Memory.
+
 ### UUID
 
 [Universally Unique Identifier](https://en.wikipedia.org/wiki/Universally_unique_identifier).
