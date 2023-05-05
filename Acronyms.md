@@ -348,6 +348,10 @@ AMD [Platform Endorsement Key](Glossary#platform-endorsement-key), an asymetric 
 
 [Request Challenge Attestation Response](Glossary#request-challenge-attestation-response).
 
+### RTMR
+
+[Runtime measurement register](https://docs.kernel.org/x86/tdx.html#attestation).
+
 ## S
 
 ### SCE
