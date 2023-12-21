@@ -334,6 +334,10 @@ AMD [Platform Endorsement Key](Glossary#platform-endorsement-key), an asymetric 
 
 ## Q
 
+### QGS
+
+[SGX](Glossary#software-guard-extensions) Quote Generation Service / Quote Generation Server.
+
 ## R
 
 ### RA
