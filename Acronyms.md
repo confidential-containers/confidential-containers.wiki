@@ -163,6 +163,10 @@ Firmware.
 
 [Galois/Counter Mode](https://en.wikipedia.org/wiki/Galois/Counter_Mode).
 
+### GODH
+
+Guest Owner's Diffie-Hellman, a terminology used notably by [sevctl](https://github.com/platten/sevctl/blob/main/README.md).
+
 ### GOP
 
 [Guest owner proxy](Glossary#guest-owner-proxy), another term for [Key Broker Service](Glossary#key-broker-service). In the context of EFI firmware, refers to [Graphics output protocol](https://edk2-docs.gitbook.io/edk-ii-uefi-driver-writer-s-guide/23_graphics_driver_design_guidelines/232_graphics_output_protocol_implementation).
