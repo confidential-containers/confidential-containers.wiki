@@ -476,6 +476,10 @@ such as can be provided by a [TPM](#tpm), [SGX](#sgx), [TDX](#tdx) or [SEV](#sev
 a dedicated micro controller used to store secrets such as cryptographic keys,
 a secure cryptographic processor.
 
+### TSM
+
+[TEE](#tee) Security Manager.
+
 ### TXT
 
 [Intel Trusted Execution Technology](https://en.wikipedia.org/wiki/Trusted_Execution_Technology),
